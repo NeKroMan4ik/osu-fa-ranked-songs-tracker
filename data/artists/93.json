@@ -321,9 +321,13 @@
       "preview": "https://assets.ppy.sh/artists/93/Akaki Akuma no Tragedia/Ariabl%27eyeS - Senkou no Flare.mp3",
       "ranked_modes": [
         "fruits",
-        "mania"
+        "mania",
+        "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2608103
+        ],
         "mania": [
           2234576
         ],
@@ -762,5 +766,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-13T21:10:54Z"
+  "updated_at": "2026-09-20T21:07:06Z"
 }

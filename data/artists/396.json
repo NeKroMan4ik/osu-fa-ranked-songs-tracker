@@ -55,6 +55,18 @@
       }
     },
     {
+      "title": "Chartreuse Green",
+      "preview": "https://assets.ppy.sh/artists/396/without Permission/t%2Bpazolite - Chartreuse Green.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2611690
+        ]
+      }
+    },
+    {
       "title": "cheatreal",
       "preview": "https://assets.ppy.sh/artists/396/Answer from X Girlz/t%2Bpazolite - cheatreal.mp3",
       "ranked_modes": [
@@ -521,6 +533,23 @@
       }
     },
     {
+      "title": "t+pazolite feat. Rizna - Distorted Lovesong (Full Ver.)",
+      "preview": "https://assets.ppy.sh/artists/396/songs for X Girlz/tpazolite_feat._Rizna_-_Distorted_Lovesong_Full_Ver..mp3",
+      "ranked_modes": [
+        "osu",
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2493886
+        ],
+        "osu": [
+          1844686,
+          2475964
+        ]
+      }
+    },
+    {
       "title": "t+pazolite with Kabocha - Elder Dragon Legend",
       "preview": "https://assets.ppy.sh/artists/396/Elder Dragon Legend/tpazolite_with_Kabocha_-_Elder_Dragon_Legend.mp3",
       "ranked_modes": [
@@ -565,12 +594,6 @@
     {
       "title": "C-Show - sideflip (tpz Despair Remix)",
       "preview": "https://assets.ppy.sh/artists/396/Don_t Waste Me! EP/C-Show - sideflip (tpz Despair Remix).mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "Chartreuse Green",
-      "preview": "https://assets.ppy.sh/artists/396/without Permission/t%2Bpazolite - Chartreuse Green.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     },
@@ -653,12 +676,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "t+pazolite feat. Rizna - Distorted Lovesong (Full Ver.)",
-      "preview": "https://assets.ppy.sh/artists/396/songs for X Girlz/tpazolite_feat._Rizna_-_Distorted_Lovesong_Full_Ver..mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "t+pazolite vs. RoughSketch - GRK Spice",
       "preview": "https://assets.ppy.sh/artists/396/108 Sketches 3/t%2Bpazolite vs. RoughSketch - GRK Spice.mp3",
       "ranked_modes": [],
@@ -683,5 +700,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-13T21:22:13Z"
+  "updated_at": "2026-09-20T21:17:24Z"
 }

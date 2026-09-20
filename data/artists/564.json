@@ -18,11 +18,15 @@
       "title": "Glow",
       "preview": "https://assets.ppy.sh/artists/564/Glow/Chiru-san - Glow.mp3",
       "ranked_modes": [
-        "mania"
+        "mania",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
         "mania": [
           2538996
+        ],
+        "taiko": [
+          2472976
         ]
       }
     },
@@ -93,5 +97,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-13T21:11:56Z"
+  "updated_at": "2026-09-20T21:08:03Z"
 }

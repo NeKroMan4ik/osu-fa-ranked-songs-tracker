@@ -42,9 +42,13 @@
       "title": "Viatores Nebulae feat. Megurine Luka - Heart of Epitaph",
       "preview": "https://assets.ppy.sh/artists/409/Ennodia/Viatores Nebulae feat. Megurine Luka - Heart of Epitaph.mp3",
       "ranked_modes": [
-        "osu"
+        "osu",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "taiko": [
+          2548964
+        ],
         "osu": [
           2412283
         ]
@@ -141,5 +145,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-13T21:19:43Z"
+  "updated_at": "2026-09-20T21:15:08Z"
 }

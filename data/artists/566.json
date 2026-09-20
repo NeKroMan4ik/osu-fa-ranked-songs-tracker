@@ -3,6 +3,22 @@
   "name": "Inconsequentialist",
   "tracks": [
     {
+      "title": "countingstars - shadows",
+      "preview": "https://assets.ppy.sh/artists/566/shadows/countingstars - shadows.mp3",
+      "ranked_modes": [
+        "fruits",
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2539609
+        ],
+        "fruits": [
+          2523411
+        ]
+      }
+    },
+    {
       "title": "countingstars - call me",
       "preview": "https://assets.ppy.sh/artists/566/safe to fall/countingstars - call me.mp3",
       "ranked_modes": [],
@@ -17,12 +33,6 @@
     {
       "title": "countingstars - safe to fall",
       "preview": "https://assets.ppy.sh/artists/566/safe to fall/countingstars - safe to fall.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "countingstars - shadows",
-      "preview": "https://assets.ppy.sh/artists/566/shadows/countingstars - shadows.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     },
@@ -81,5 +91,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-13T21:15:04Z"
+  "updated_at": "2026-09-20T21:10:55Z"
 }

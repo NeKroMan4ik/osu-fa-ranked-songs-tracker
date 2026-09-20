@@ -32,9 +32,13 @@
       "ranked_modes": [
         "fruits",
         "mania",
-        "osu"
+        "osu",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "taiko": [
+          2573853
+        ],
         "osu": [
           2523852,
           2563096
@@ -135,5 +139,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-13T21:22:18Z"
+  "updated_at": "2026-09-20T21:17:29Z"
 }

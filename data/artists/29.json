@@ -18,9 +18,13 @@
       "title": "Culprate & Dictate - Pencilina",
       "preview": "https://assets.ppy.sh/artists/29/Unity Project%2C pt. 2/Culprate__Dictate_-_Pencilina.mp3",
       "ranked_modes": [
+        "mania",
         "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "mania": [
+          2555009
+        ],
         "osu": [
           722634,
           755651
@@ -186,5 +190,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-13T21:12:16Z"
+  "updated_at": "2026-09-20T21:08:20Z"
 }

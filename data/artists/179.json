@@ -252,6 +252,18 @@
       }
     },
     {
+      "title": "TRUTH",
+      "preview": "https://assets.ppy.sh/artists/179/10th Album 「Nazokake Alice」/ABSOLUTE CASTAWAY - TRUTH.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2607658
+        ]
+      }
+    },
+    {
       "title": "Al Tarf no Ginmaku",
       "preview": "https://assets.ppy.sh/artists/179/15th Album 「ASTRO=FILMS」/ABSOLUTE CASTAWAY - Al Tarf no Ginmaku.mp3",
       "ranked_modes": [],
@@ -490,13 +502,7 @@
       "preview": "https://assets.ppy.sh/artists/179/11th Single 「Toushin Gengi Jo」/ABSOLUTE CASTAWAY - Toushin Romantica.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "TRUTH",
-      "preview": "https://assets.ppy.sh/artists/179/10th Album 「Nazokake Alice」/ABSOLUTE CASTAWAY - TRUTH.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-13T21:09:53Z"
+  "updated_at": "2026-09-20T21:06:11Z"
 }

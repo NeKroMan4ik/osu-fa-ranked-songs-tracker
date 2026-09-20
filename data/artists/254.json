@@ -15,6 +15,18 @@
       }
     },
     {
+      "title": "Seven Lions & Echos - Cold Skin (Stonebank Remix)",
+      "preview": "https://assets.ppy.sh/artists/254/Songs/Seven Lions %26 Echos - Cold Skin (Stonebank Remix).mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2618764
+        ]
+      }
+    },
+    {
       "title": "The Pressure",
       "preview": "https://assets.ppy.sh/artists/254/Songs/Stonebank - The Pressure.mp3",
       "ranked_modes": [
@@ -43,14 +55,8 @@
       }
     },
     {
-      "title": "Rogue & Stonebank & Slippy - Unity",
-      "preview": "https://assets.ppy.sh/artists/254/Songs/Rogue %26 Stonebank %26 Slippy - Unity.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "Seven Lions & Echos - Cold Skin (Stonebank Remix)",
-      "preview": "https://assets.ppy.sh/artists/254/Songs/Seven Lions %26 Echos - Cold Skin (Stonebank Remix).mp3",
+      "title": "Rogue x Stonebank x Slippy - Unity",
+      "preview": "https://assets.ppy.sh/artists/254/Songs/Rogue_x_Stonebank_x_Slippy_-_Unity.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     },
@@ -61,5 +67,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-13T21:21:51Z"
+  "updated_at": "2026-09-20T21:17:05Z"
 }

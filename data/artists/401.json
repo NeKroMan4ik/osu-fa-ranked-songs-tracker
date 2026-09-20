@@ -187,6 +187,18 @@
       }
     },
     {
+      "title": "my new song",
+      "preview": "https://assets.ppy.sh/artists/401/Your Moms Revenge/Akiri_-_my_new_song.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2613712
+        ]
+      }
+    },
+    {
       "title": "Oshi Shinobu",
       "preview": "https://assets.ppy.sh/artists/401/Your Moms Revenge/Akiri - Oshi Shinobu.mp3",
       "ranked_modes": [
@@ -582,12 +594,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "my new song",
-      "preview": "https://assets.ppy.sh/artists/401/Your Moms Revenge/Akiri_-_my_new_song.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Not The Same",
       "preview": "https://assets.ppy.sh/artists/401/Dreamless Wanderers/Akiri - Not The Same.mp3",
       "ranked_modes": [],
@@ -750,5 +756,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-13T21:10:17Z"
+  "updated_at": "2026-09-20T21:06:33Z"
 }

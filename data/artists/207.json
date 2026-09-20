@@ -484,6 +484,18 @@
       }
     },
     {
+      "title": "solfa feat. KOTOKO - Fancy Game!?",
+      "preview": "https://assets.ppy.sh/artists/207/chronicle -supersonic-/solfa feat. KOTOKO - Fancy Game!.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2557069
+        ]
+      }
+    },
+    {
       "title": "solfa feat. KOTOKO - Sakura Hitohira Koi Moyou",
       "preview": "https://assets.ppy.sh/artists/207/chronicle %7Eforest stage%7E/solfa feat. KOTOKO - Sakura Hitohira Koi Moyou.mp3",
       "ranked_modes": [
@@ -866,12 +878,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "solfa feat. KOTOKO - Fancy Game!?",
-      "preview": "https://assets.ppy.sh/artists/207/chronicle -supersonic-/solfa feat. KOTOKO - Fancy Game!.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "solfa feat. Milk - 1 2 3 Paradise!",
       "preview": "https://assets.ppy.sh/artists/207/chronicle %7Eforest stage%7E/solfa feat. Milk - 1 2 3 Paradise!.mp3",
       "ranked_modes": [],
@@ -950,5 +956,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-13T21:21:33Z"
+  "updated_at": "2026-09-20T21:16:48Z"
 }

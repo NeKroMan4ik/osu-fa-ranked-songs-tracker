@@ -75,14 +75,15 @@
         "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          1201708,
+          2569320
+        ],
         "fruits": [
           2593919
         ],
         "mania": [
           1962820
-        ],
-        "osu": [
-          1201708
         ]
       }
     },
@@ -159,5 +160,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-13T21:09:58Z"
+  "updated_at": "2026-09-20T21:06:15Z"
 }

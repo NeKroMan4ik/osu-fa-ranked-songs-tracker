@@ -93,9 +93,13 @@
       "preview": "https://assets.ppy.sh/artists/197/Futari no/Harumaki Gohan feat. Hatsune Miku - Yakusoku.mp3",
       "ranked_modes": [
         "fruits",
-        "osu"
+        "osu",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "taiko": [
+          2615942
+        ],
         "osu": [
           1749417
         ],
@@ -172,9 +176,13 @@
       "preview": "https://assets.ppy.sh/artists/197/Futari no/Harumaki Gohan - Yakusoku.mp3",
       "ranked_modes": [
         "fruits",
-        "osu"
+        "osu",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "taiko": [
+          2615942
+        ],
         "osu": [
           1749417
         ],
@@ -220,5 +228,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-13T21:14:27Z"
+  "updated_at": "2026-09-20T21:10:21Z"
 }

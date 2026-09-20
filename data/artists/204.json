@@ -34,9 +34,13 @@
       "title": "Ginkyo Sekai (feat. Kasane Teto)",
       "preview": "https://assets.ppy.sh/artists/204/Songs/DJ_Raisei_-_Ginkyo_Sekai_feat._Kasane_Teto.mp3",
       "ranked_modes": [
-        "fruits"
+        "fruits",
+        "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2610333
+        ],
         "fruits": [
           2577241,
           2595465
@@ -146,5 +150,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-13T21:12:45Z"
+  "updated_at": "2026-09-20T21:08:47Z"
 }

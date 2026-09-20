@@ -59,9 +59,13 @@
       "title": "Fumetsu no Gekijou",
       "preview": "https://assets.ppy.sh/artists/222/Juu/KINEMA106 - Fumetsu no Gekijou.mp3",
       "ranked_modes": [
-        "osu"
+        "osu",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "taiko": [
+          2155535
+        ],
         "osu": [
           1985962
         ]
@@ -315,5 +319,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-13T21:15:56Z"
+  "updated_at": "2026-09-20T21:11:42Z"
 }
