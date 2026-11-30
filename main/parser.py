@@ -2,10 +2,11 @@ from __future__ import annotations
 
 import json
 import time
-from curl_cffi import requests
-from bs4 import BeautifulSoup
 
+from bs4 import BeautifulSoup
 from config import BASE_URL, SCRAPE_DELAY
+from curl_cffi import requests
+
 
 class HtmlClient:
     def __init__(self) -> None:
@@ -47,7 +48,7 @@ class HtmlClient:
 
         for script in soup.find_all("script", {"type": "application/json"}):
             sid = script.get("id", "")
-            if not (sid.startswith("album-json-") or sid.startswith("singles-json-")):
+            if not (sid.startswith(("album-json-", "singles-json-"))):
                 continue
             try:
                 data = json.loads(script.string or "")

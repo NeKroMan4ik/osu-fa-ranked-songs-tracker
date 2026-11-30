@@ -4,16 +4,14 @@ import argparse
 import json
 import os
 import sys
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
+from build import build_artist_record
+from config import ARTISTS_DIR, INDEX_PATH
 from dotenv import load_dotenv
 from ossapi import Ossapi
-from tqdm import tqdm
-
 from parser import HtmlClient
-from config import ARTISTS_DIR, INDEX_PATH
-from build import build_artist_record
-
+from tqdm import tqdm
 
 load_dotenv()
 
@@ -27,7 +25,7 @@ def write_artist(artist: dict) -> None:
 def write_index(artists: list[dict]) -> None:
     index = {
         "metadata": {
-            "last_updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "last_updated": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "total_artists": len(artists),
             "total_songs": sum(len(a["tracks"]) for a in artists),
         },
@@ -55,7 +53,7 @@ def load_existing_artists() -> dict:
             data = json.loads(path.read_text(encoding="utf-8"))
             if isinstance(data, dict) and "id" in data:
                 result[data["id"]] = data
-        except Exception as e:
+        except (OSError, json.JSONDecodeError) as e:
             print(f"Could not read {path}: {e}", file=sys.stderr)
     return result
 
@@ -131,7 +129,7 @@ def run() -> None:
                 existing[artist["id"]] = artist
                 processed += 1
                 print(f"✓ Updated: {raw['name']}")
-            except Exception as e:
+            except Exception as e: # noqa: BLE001 - one artist error shouldn't halt the entire cycle.
                 print(f"✗ {raw['name']} → {e}", file=sys.stderr)
 
         if processed > 0:
@@ -159,7 +157,7 @@ def run() -> None:
             artist = build_artist_record(html_client, api, raw)
             write_artist(artist)
             results.append(artist)
-        except Exception as exc:
+        except Exception as exc: # noqa: BLE001 - one artist error shouldn't halt the entire cycle.
             tqdm.write(f"✗ {raw['name']} → {exc}", file=sys.stderr)
 
     write_index(results)

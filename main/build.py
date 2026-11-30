@@ -1,10 +1,10 @@
 from __future__ import annotations
 
-from datetime import datetime, timezone
-from ossapi import Ossapi
+from datetime import UTC, datetime
 
-from parser import HtmlClient
 from api_beatmapset_search import fetch_all_ranked_for_artist
+from ossapi import Ossapi
+from parser import HtmlClient
 
 
 def build_artist_record(
@@ -46,5 +46,5 @@ def build_artist_record(
         "id": artist_id,
         "name": artist_name,
         "tracks": tracks,
-        "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "updated_at": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"),
     }

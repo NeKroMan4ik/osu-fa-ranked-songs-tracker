@@ -1,12 +1,10 @@
 from __future__ import annotations
 
-import sys
 import time
 
+from config import SEARCH_DELAY
 from ossapi import Ossapi
 from ossapi.enums import BeatmapsetSearchCategory
-
-from config import SEARCH_DELAY
 
 
 def fetch_all_ranked_for_artist(
@@ -17,15 +15,12 @@ def fetch_all_ranked_for_artist(
     cursor = None
 
     while True:
-        try:
-            result = api.search_beatmapsets(
-                query=f"featured_artist={artist_id}",
-                category=BeatmapsetSearchCategory.RANKED,
-                cursor=cursor,
-            )
-        except Exception as e:
-            print(f"  Search failed for artist_id={artist_id}: {e}", file=sys.stderr)
-            break
+
+        result = api.search_beatmapsets(
+            query=f"featured_artist={artist_id}",
+            category=BeatmapsetSearchCategory.RANKED,
+            cursor=cursor,
+        )
 
         for bms in result.beatmapsets:
             key = bms.title.lower()
