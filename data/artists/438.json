@@ -35,7 +35,8 @@
       ],
       "beatmapset_ids_by_mode": {
         "osu": [
-          2524484
+          2524484,
+          2597467
         ],
         "taiko": [
           1813733,
@@ -102,5 +103,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:11:20Z"
+  "updated_at": "2026-11-30T12:34:45Z"
 }

@@ -30,9 +30,13 @@
       "title": "BlackY feat. Risa Yuzuki - Lemonade Fizz",
       "preview": "https://assets.ppy.sh/artists/211/Imitator/BlackY_feat._Risa_Yuzuki_-_Lemonade_Fizz.mp3",
       "ranked_modes": [
+        "mania",
         "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "mania": [
+          2568499
+        ],
         "osu": [
           2524476
         ]
@@ -83,9 +87,13 @@
       "title": "Kayuki feat. Risa Yuzuki - Umbilical",
       "preview": "https://assets.ppy.sh/artists/211/AMARTIA/Kayuki_feat._Risa_Yuzuki_-_Umbilical.mp3",
       "ranked_modes": [
+        "mania",
         "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "mania": [
+          2603678
+        ],
         "osu": [
           2332292
         ]
@@ -262,6 +270,12 @@
       "beatmapset_ids_by_mode": {}
     },
     {
+      "title": "Risa Yuzuki (Prod. Feryquitous) - EtE",
+      "preview": "https://assets.ppy.sh/artists/211/Songs/Risa_Yuzuki_Prod._Feryquitous_-_EtE.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
       "title": "Seisen no Tori",
       "preview": "https://assets.ppy.sh/artists/211/Replique/Risa Yuzuki - Seisen no Tori.mp3",
       "ranked_modes": [],
@@ -280,5 +294,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:15:40Z"
+  "updated_at": "2026-11-30T12:39:04Z"
 }

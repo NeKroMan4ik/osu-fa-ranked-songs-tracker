@@ -261,9 +261,13 @@
       "title": "Seisen (feat. nayuta)",
       "preview": "https://assets.ppy.sh/artists/95/Songs/ARForest_-_Seisen_feat._nayuta.mp3",
       "ranked_modes": [
+        "fruits",
         "mania"
       ],
       "beatmapset_ids_by_mode": {
+        "fruits": [
+          2562752
+        ],
         "mania": [
           2508317
         ]
@@ -311,5 +315,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:07:04Z"
+  "updated_at": "2026-11-30T12:30:22Z"
 }

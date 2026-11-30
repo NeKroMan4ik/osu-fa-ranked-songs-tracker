@@ -91,6 +91,34 @@
       }
     },
     {
+      "title": "Goku",
+      "preview": "https://assets.ppy.sh/artists/35/MOGARI - Shi e Fukeru Omoi wa Rikujoku Sura Kurai%2C Kanata no Sei o Aisuru Tame ni Inoti o Tataeru/Imperial Circus Dead Decadence - Goku.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2556986
+        ]
+      }
+    },
+    {
+      "title": "Haishita Shoujo wa, Haiyoru Konton to Kaikousu.",
+      "preview": "https://assets.ppy.sh/artists/35/%E7%8B%82%E3%81%8A%E3%81%97%E3%81%8F%E5%92%B2%E3%81%84%E3%81%9F%E5%87%84%E6%83%A8%E3%81%AA%E9%AA%B8%E3%81%AF%E5%A5%8F%E3%81%A7%E3%80%81%E6%84%9B%E3%81%8A%E3%81%97%E3%81%8F%E8%A3%82%E3%81%84%E3%81%9F%E5%B0%91%E5%A5%B3%E3%81%AF%E8%81%96%E9%A4%90%E3%81%AE%E8%A9%9E%E3%82%92%E8%AC%B3%E3%81%86%E3%80%82/Imperial_Circus_Dead_Decadence_-_Haishita_Shoujo_wa_Haiyoru_Konton_to_Kaikousu..mp3",
+      "ranked_modes": [
+        "osu",
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          1335661
+        ],
+        "osu": [
+          890412
+        ]
+      }
+    },
+    {
       "title": "Hitsuunaru Kyouon wa Kanashiki Kaikou mode:Omega",
       "preview": "https://assets.ppy.sh/artists/35/MOGARI - Shi e Fukeru Omoi wa Rikujoku Sura Kurai%2C Kanata no Sei o Aisuru Tame ni Inoti o Tataeru/Imperial Circus Dead Decadence - Hitsuunaru Kyouon wa Kanashiki Kaikou modeOmega.mp3",
       "ranked_modes": [
@@ -129,14 +157,15 @@
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          1596665,
+          2512515
+        ],
         "fruits": [
           2478651
         ],
         "taiko": [
           1702653
-        ],
-        "osu": [
-          1596665
         ]
       }
     },
@@ -300,6 +329,12 @@
       }
     },
     {
+      "title": "BRING+EYES=DEATH+INVITE (Orchestral Ver.)",
+      "preview": "https://assets.ppy.sh/artists/35/%E8%85%90%E8%9D%95%E3%83%AB%E3%82%B5%E3%83%B3%E3%83%81%E3%83%9E%E3%83%B3%E3%80%81%E4%B8%8D%E6%AD%BB%E6%AC%B2%E3%81%AE%E7%8C%BF%E6%A5%BD%E5%BA%A7%E3%80%82/Imperial_Circus_Dead_Decadence_-_BRINGEYESDEATHINVITE_Orchestral_Ver..mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
       "title": "Bunretsu Shita Doke to Hakkyo no Shudo Onna",
       "preview": "https://assets.ppy.sh/artists/35/MOGARI - Shi e Fukeru Omoi wa Rikujoku Sura Kurai%2C Kanata no Sei o Aisuru Tame ni Inoti o Tataeru/Imperial Circus Dead Decadence - Bunretsu Shita Doke to Hakkyo no Shudo Onna.mp3",
       "ranked_modes": [],
@@ -308,18 +343,6 @@
     {
       "title": "Fushoku Resentment...",
       "preview": "https://assets.ppy.sh/artists/35/previews/863.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "Goku",
-      "preview": "https://assets.ppy.sh/artists/35/MOGARI - Shi e Fukeru Omoi wa Rikujoku Sura Kurai%2C Kanata no Sei o Aisuru Tame ni Inoti o Tataeru/Imperial Circus Dead Decadence - Goku.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "Hai shita Shoujo Wa, Haiyoru Konton To Kaikousu.",
-      "preview": "https://assets.ppy.sh/artists/35/%E7%8B%82%E3%81%8A%E3%81%97%E3%81%8F%E5%92%B2%E3%81%84%E3%81%9F%E5%87%84%E6%83%A8%E3%81%AA%E9%AA%B8%E3%81%AF%E5%A5%8F%E3%81%A7%E3%80%81%E6%84%9B%E3%81%8A%E3%81%97%E3%81%8F%E8%A3%82%E3%81%84%E3%81%9F%E5%B0%91%E5%A5%B3%E3%81%AF%E8%81%96%E9%A4%90%E3%81%AE%E8%A9%9E%E3%82%92%E8%AC%B3%E3%81%86%E3%80%82/Imperial Circus Dead Decadence - Hai shita Shoujo Wa%2C Haiyoru Konton To Kaikousu..mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     },
@@ -378,5 +401,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:10:50Z"
+  "updated_at": "2026-11-30T12:34:14Z"
 }

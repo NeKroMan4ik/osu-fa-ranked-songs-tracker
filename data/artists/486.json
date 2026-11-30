@@ -63,6 +63,18 @@
       }
     },
     {
+      "title": "Monochrome Bouquet",
+      "preview": "https://assets.ppy.sh/artists/486/Songs/Dispel - Monochrome Bouquet.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2525802
+        ]
+      }
+    },
+    {
       "title": "Rakakun- & Dispel - Shitsusei (feat. Altair Aquila)",
       "preview": "https://assets.ppy.sh/artists/486/Shitsusei/Rakakun- %26 Dispel - Shitsusei (feat. Altair Aquila).mp3",
       "ranked_modes": [
@@ -107,13 +119,7 @@
       "preview": "https://assets.ppy.sh/artists/486/Songs/Dispel - Ming to the Gat.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "Monochrome Bouquet",
-      "preview": "https://assets.ppy.sh/artists/486/Songs/Dispel - Monochrome Bouquet.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:08:44Z"
+  "updated_at": "2026-11-30T12:32:04Z"
 }

@@ -268,9 +268,13 @@
       "title": "Body F10ating in the Zero Gravity Space",
       "preview": "https://assets.ppy.sh/artists/31/Tera I_O/Camellia - Body F10ating in the Zero Gravity Space.mp3",
       "ranked_modes": [
+        "mania",
         "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "mania": [
+          2631845
+        ],
         "osu": [
           1266354,
           1511778
@@ -511,10 +515,14 @@
       "title": "Camellia feat. Nanahira - Kizuitara Shunkashuutou",
       "preview": "https://assets.ppy.sh/artists/31/Versus/Camellia_feat._Nanahira_-_Kizuitara_Shunkashuutou.mp3",
       "ranked_modes": [
+        "fruits",
         "mania",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "fruits": [
+          2288233
+        ],
         "taiko": [
           2292569
         ],
@@ -600,7 +608,8 @@
       ],
       "beatmapset_ids_by_mode": {
         "taiko": [
-          2444077
+          2444077,
+          2618399
         ],
         "osu": [
           2444077
@@ -615,7 +624,8 @@
       ],
       "beatmapset_ids_by_mode": {
         "mania": [
-          2566858
+          2566858,
+          2612139
         ]
       }
     },
@@ -656,6 +666,7 @@
         "osu": [
           383147,
           627593,
+          693398,
           2235131
         ],
         "fruits": [
@@ -710,6 +721,18 @@
         ],
         "osu": [
           795610
+        ]
+      }
+    },
+    {
+      "title": "Camellia vs. Kaminose Tsukasa - Resonant Musical Automaton of Twin Agates",
+      "preview": "https://assets.ppy.sh/artists/31/Songs/Camellia_vs._Kaminose_Tsukasa_-_Resonant_Musical_Automaton_of_Twin_Agates.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2616518
         ]
       }
     },
@@ -1055,20 +1078,23 @@
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
-        "fruits": [
-          1794725,
-          2528654
+        "taiko": [
+          567916,
+          2605981
         ],
         "osu": [
           424600,
           517474,
-          1060325
+          1060325,
+          2605981
         ],
         "mania": [
-          575053
+          575053,
+          2605981
         ],
-        "taiko": [
-          567916
+        "fruits": [
+          1794725,
+          2528654
         ]
       }
     },
@@ -1162,9 +1188,13 @@
       "title": "FINAL BLENDERMAN APPEARED. (feat. RichaadEB)",
       "preview": "https://assets.ppy.sh/artists/31/U.U.F.O/Camellia - FINAL BLENDERMAN APPEARED. (feat. RichaadEB).mp3",
       "ranked_modes": [
+        "fruits",
         "mania"
       ],
       "beatmapset_ids_by_mode": {
+        "fruits": [
+          2629571
+        ],
         "mania": [
           1900729,
           2019520,
@@ -1510,11 +1540,15 @@
       "title": "Introduction - PLANET//SHAPER",
       "preview": "https://assets.ppy.sh/artists/31/PLANET__SHAPER/Camellia - Introduction - PLANETSHAPER.mp3",
       "ranked_modes": [
+        "fruits",
         "mania",
         "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "fruits": [
+          2646569
+        ],
         "mania": [
           376293,
           2417462
@@ -1543,9 +1577,13 @@
       "title": "Ironmouse & Camellia - Waifu Jam (osu! edit)",
       "preview": "https://assets.ppy.sh/artists/31/Songs/Ironmouse and Camellia - Waifu Jam (osu! edit).mp3",
       "ranked_modes": [
+        "fruits",
         "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "fruits": [
+          2558878
+        ],
         "osu": [
           1999975
         ]
@@ -2094,11 +2132,15 @@
       "title": "PLANET//SHAPER",
       "preview": "https://assets.ppy.sh/artists/31/PLANET__SHAPER/Camellia - PLANETSHAPER.mp3",
       "ranked_modes": [
+        "fruits",
         "mania",
         "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "fruits": [
+          2646569
+        ],
         "mania": [
           376293,
           2417462
@@ -2254,9 +2296,13 @@
       "title": "R U Still xxxx?",
       "preview": "https://assets.ppy.sh/artists/31/PLANET__SHAPER/Camellia - R U Still xxxx.mp3",
       "ranked_modes": [
-        "fruits"
+        "fruits",
+        "mania"
       ],
       "beatmapset_ids_by_mode": {
+        "mania": [
+          2480805
+        ],
         "fruits": [
           2430086,
           2575094
@@ -2860,12 +2906,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Camellia vs. Kaminose Tsukasa - Resonant Musical Automaton of Twin Agates",
-      "preview": "https://assets.ppy.sh/artists/31/Songs/Camellia_vs._Kaminose_Tsukasa_-_Resonant_Musical_Automaton_of_Twin_Agates.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Camellia, Tsuko feat. Nanahira - Present",
       "preview": "https://assets.ppy.sh/artists/31/4orce/Camellia%2C Tsuko feat. Nanahira - Present.mp3",
       "ranked_modes": [],
@@ -3208,5 +3248,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:07:54Z"
+  "updated_at": "2026-11-30T12:31:14Z"
 }

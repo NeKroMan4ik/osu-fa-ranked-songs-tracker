@@ -39,6 +39,18 @@
       }
     },
     {
+      "title": "SIU",
+      "preview": "https://assets.ppy.sh/artists/504/Songs/MARETU_-_SIU.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2492118
+        ]
+      }
+    },
+    {
       "title": "Tool",
       "preview": "https://assets.ppy.sh/artists/504/Songs/MARETU - Tool.mp3",
       "ranked_modes": [
@@ -108,17 +120,11 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "SIU",
-      "preview": "https://assets.ppy.sh/artists/504/Songs/MARETU_-_SIU.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "White Happy",
       "preview": "https://assets.ppy.sh/artists/504/Songs/MARETU - White Happy.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:13:01Z"
+  "updated_at": "2026-11-30T12:36:25Z"
 }

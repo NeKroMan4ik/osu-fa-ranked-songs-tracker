@@ -42,9 +42,13 @@
       "title": "Equus",
       "preview": "https://assets.ppy.sh/artists/86/Exul/Ne Obliviscaris - Equus.mp3",
       "ranked_modes": [
-        "osu"
+        "osu",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "taiko": [
+          2618232
+        ],
         "osu": [
           2023758
         ]
@@ -173,6 +177,18 @@
       }
     },
     {
+      "title": "Tapestry Of The Starless Abstract",
+      "preview": "https://assets.ppy.sh/artists/86/previews/2232.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2566264
+        ]
+      }
+    },
+    {
       "title": "Devour Me, Colossus (Part I)",
       "preview": "https://assets.ppy.sh/artists/86/previews/2223.mp3",
       "ranked_modes": [],
@@ -197,12 +213,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Tapestry Of The Starless Abstract",
-      "preview": "https://assets.ppy.sh/artists/86/previews/2232.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Urn (Part I) - And Within the Void We Are Breathless",
       "preview": "https://assets.ppy.sh/artists/86/previews/2233.mp3",
       "ranked_modes": [],
@@ -221,5 +231,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:14:02Z"
+  "updated_at": "2026-11-30T12:37:24Z"
 }

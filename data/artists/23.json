@@ -209,9 +209,13 @@
       "title": "Luvin' You",
       "preview": "https://assets.ppy.sh/artists/23/previews/456.mp3",
       "ranked_modes": [
+        "fruits",
         "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "fruits": [
+          2605983
+        ],
         "osu": [
           8923
         ]
@@ -670,5 +674,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:08:15Z"
+  "updated_at": "2026-11-30T12:31:35Z"
 }

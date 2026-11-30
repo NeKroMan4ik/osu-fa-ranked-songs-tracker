@@ -3,18 +3,6 @@
   "name": "miraie",
   "tracks": [
     {
-      "title": "kuru x miraie - re:start",
-      "preview": "https://assets.ppy.sh/artists/162/Songs/kuru%20x%20miraie%20-%20restart%20%28space%20%2B%20kuru%29.mp3",
-      "ranked_modes": [
-        "taiko"
-      ],
-      "beatmapset_ids_by_mode": {
-        "taiko": [
-          1796440
-        ]
-      }
-    },
-    {
       "title": "miraie & blackwinterwells - facade",
       "preview": "https://assets.ppy.sh/artists/162/facade/miraie & blackwinterwells - facade.mp3",
       "ranked_modes": [
@@ -105,6 +93,12 @@
       "beatmapset_ids_by_mode": {}
     },
     {
+      "title": "kuru x miraie - re:start (space + kuru)",
+      "preview": "https://assets.ppy.sh/artists/162/Songs/kuru_x_miraie_-_restart_space__kuru.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
       "title": "Milkoi & miraie - Solemnity",
       "preview": "https://assets.ppy.sh/artists/162/Somnolent/Milkoi & miraie - Solemnity.mp3",
       "ranked_modes": [],
@@ -159,5 +153,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:13:28Z"
+  "updated_at": "2026-11-30T12:36:51Z"
 }

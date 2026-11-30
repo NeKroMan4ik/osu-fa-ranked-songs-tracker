@@ -84,6 +84,18 @@
       }
     },
     {
+      "title": "EDEN",
+      "preview": "https://assets.ppy.sh/artists/93/3rd Single %E7%89%87%E7%BF%BC%E3%81%AE%E3%83%AD%E3%83%9E%E3%83%B3%E3%82%B7%E3%82%A2/Ariabl%27eyeS - EDEN.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2602401
+        ]
+      }
+    },
+    {
       "title": "Gunjou no Messiah",
       "preview": "https://assets.ppy.sh/artists/93/Ariabl%27eyeS 4th Single %E6%9C%88%E8%9D%95%E3%82%A2%E3%83%AB%E3%82%AB%E3%83%87%E3%82%A3%E3%82%A2/Ariabl%27eyeS - Gunjou no Messiah.mp3",
       "ranked_modes": [
@@ -268,12 +280,13 @@
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
-        "mania": [
-          2428522
-        ],
         "osu": [
           544062,
-          1118444
+          1118444,
+          2598440
+        ],
+        "mania": [
+          2428522
         ],
         "taiko": [
           1812360
@@ -326,7 +339,8 @@
       ],
       "beatmapset_ids_by_mode": {
         "osu": [
-          2608103
+          2608103,
+          2614051
         ],
         "mania": [
           2234576
@@ -480,12 +494,6 @@
     {
       "title": "Doukoku Catastrophe",
       "preview": "https://assets.ppy.sh/artists/93/Ariabl%27eyeS 1st Album %E7%A2%A7%E3%81%8D%E5%B9%BB%E6%83%B3%E3%81%AE%E3%82%A8%E3%83%AA%E3%82%B8%E3%82%A6%E3%83%A0/Ariabl%27eyeS - Doukoku Catastrophe.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "EDEN",
-      "preview": "https://assets.ppy.sh/artists/93/3rd Single %E7%89%87%E7%BF%BC%E3%81%AE%E3%83%AD%E3%83%9E%E3%83%B3%E3%82%B7%E3%82%A2/Ariabl%27eyeS - EDEN.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     },
@@ -766,5 +774,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:07:06Z"
+  "updated_at": "2026-11-30T12:30:24Z"
 }

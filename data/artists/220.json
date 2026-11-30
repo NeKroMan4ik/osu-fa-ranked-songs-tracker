@@ -193,9 +193,13 @@
       "title": "Ushinahareru Runazuki",
       "preview": "https://assets.ppy.sh/artists/220/Uteruchesis/Marmalade butcher - Ushinahareru Runazuki.mp3",
       "ranked_modes": [
-        "mania"
+        "mania",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "taiko": [
+          2569152
+        ],
         "mania": [
           1486395
         ]
@@ -311,5 +315,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:13:03Z"
+  "updated_at": "2026-11-30T12:36:27Z"
 }

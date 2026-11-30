@@ -26,11 +26,15 @@
       "title": "Akasha",
       "preview": "https://assets.ppy.sh/artists/727/Songs/xi - Akasha.mp3",
       "ranked_modes": [
+        "fruits",
         "mania",
         "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "fruits": [
+          2426434
+        ],
         "mania": [
           87876,
           1688086,
@@ -165,6 +169,10 @@
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          292301,
+          2510026
+        ],
         "fruits": [
           1728550,
           2320665
@@ -174,9 +182,6 @@
         ],
         "mania": [
           919633
-        ],
-        "osu": [
-          292301
         ]
       }
     },
@@ -503,9 +508,13 @@
       "title": "Sedap Malam",
       "preview": "https://assets.ppy.sh/artists/727/Parousia/xi - Sedap Malam.mp3",
       "ranked_modes": [
-        "mania"
+        "mania",
+        "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2598943
+        ],
         "mania": [
           118965,
           309237
@@ -553,6 +562,7 @@
       ],
       "beatmapset_ids_by_mode": {
         "osu": [
+          1407992,
           1815879
         ]
       }
@@ -675,5 +685,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:19:02Z"
+  "updated_at": "2026-11-30T12:42:24Z"
 }

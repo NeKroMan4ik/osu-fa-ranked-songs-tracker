@@ -3,6 +3,18 @@
   "name": "sugosugiii",
   "tracks": [
     {
+      "title": "sugosugiii feat. Eili - Saishuu Sonzai : Hakai Sekai no Shinsei-Ryoku",
+      "preview": "https://assets.ppy.sh/artists/442/Saishuu Sonzai/sugosugiii_feat._Eili_-_Saishuu_Sonzai_Hakai_Sekai_no_Shinsei-Ryoku.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2602300
+        ]
+      }
+    },
+    {
       "title": "sugosugiii, SiLiS - Reminiscing Onward",
       "preview": "https://assets.ppy.sh/artists/442/Reminiscing Onward/sugosugiii_SiLiS_-_Reminiscing_Onward.mp3",
       "ranked_modes": [
@@ -35,6 +47,12 @@
     {
       "title": "Achromatism Entangle",
       "preview": "https://assets.ppy.sh/artists/442/Achromatism Entangle/sugosugiii - Achromatism Entangle.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Akiri & sugosugiii - To Flowers That Wilted",
+      "preview": "https://assets.ppy.sh/artists/442/Songs/Akiri__sugosugiii_-_To_Flowers_That_Wilted.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     },
@@ -129,12 +147,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "sugosugiii feat. Eili - Saishuu Sonzai : Hakai Sekai no Shinsei-Ryoku",
-      "preview": "https://assets.ppy.sh/artists/442/Saishuu Sonzai/sugosugiii_feat._Eili_-_Saishuu_Sonzai_Hakai_Sekai_no_Shinsei-Ryoku.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "The Edge of Bravery",
       "preview": "https://assets.ppy.sh/artists/442/The Edge Of Bravery/sugosugiii - The Edge of Bravery.mp3",
       "ranked_modes": [],
@@ -171,5 +183,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:17:09Z"
+  "updated_at": "2026-11-30T12:40:34Z"
 }

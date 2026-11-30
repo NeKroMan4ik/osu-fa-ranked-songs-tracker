@@ -108,6 +108,30 @@
       }
     },
     {
+      "title": "Daishibyo set 15 ~ Jinja no Atarashii Kaze",
+      "preview": "https://assets.ppy.sh/artists/14/previews/1389.mp3",
+      "ranked_modes": [
+        "fruits",
+        "mania",
+        "osu",
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2600955
+        ],
+        "fruits": [
+          2600955
+        ],
+        "taiko": [
+          2600955
+        ],
+        "mania": [
+          2600955
+        ]
+      }
+    },
+    {
       "title": "Eientewi set 08 A ~ Maiden's Capriccio",
       "preview": "https://assets.ppy.sh/artists/14/previews/279.mp3",
       "ranked_modes": [
@@ -316,6 +340,30 @@
       }
     },
     {
+      "title": "Moriya set 00 ReEdit ~ Fuuin Sareshi Kamigami",
+      "preview": "https://assets.ppy.sh/artists/14/previews/1303.mp3",
+      "ranked_modes": [
+        "fruits",
+        "mania",
+        "osu",
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2598664
+        ],
+        "taiko": [
+          2598664
+        ],
+        "mania": [
+          2598664
+        ],
+        "fruits": [
+          2598664
+        ]
+      }
+    },
+    {
       "title": "Moriya set 04 ReEdit ~ Unmei no Dark Side",
       "preview": "https://assets.ppy.sh/artists/14/previews/1307.mp3",
       "ranked_modes": [
@@ -396,6 +444,18 @@
         ],
         "taiko": [
           1151630
+        ]
+      }
+    },
+    {
+      "title": "Muenzuka set 10 ~ Tamashii no Hana",
+      "preview": "https://assets.ppy.sh/artists/14/previews/1355.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2651641
         ]
       }
     },
@@ -681,12 +741,6 @@
     {
       "title": "Daishibyo set 11 ~ Chiisana Yokubou no Hoshizora",
       "preview": "https://assets.ppy.sh/artists/14/previews/1385.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "Daishibyo set 15 ~ Jinja no Atarashii Kaze",
-      "preview": "https://assets.ppy.sh/artists/14/previews/1389.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     },
@@ -1045,12 +1099,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Moriya set 00 ReEdit ~ Fuuin Sareshi Kamigami",
-      "preview": "https://assets.ppy.sh/artists/14/previews/1303.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Moriya set 01 ReEdit ~ Hitokoishi Kamisama",
       "preview": "https://assets.ppy.sh/artists/14/previews/1304.mp3",
       "ranked_modes": [],
@@ -1137,12 +1185,6 @@
     {
       "title": "Muenzuka set 08 ~ Shigan no Tsuka",
       "preview": "https://assets.ppy.sh/artists/14/previews/1353.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "Muenzuka set 10 ~ Tamashii no Hana",
-      "preview": "https://assets.ppy.sh/artists/14/previews/1355.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     },
@@ -1339,5 +1381,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:15:36Z"
+  "updated_at": "2026-11-30T12:38:59Z"
 }

@@ -15,6 +15,18 @@
       }
     },
     {
+      "title": "chromastellia",
+      "preview": "https://assets.ppy.sh/artists/466/chromastellia/ak%2Bq - chromastellia.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2602951
+        ]
+      }
+    },
+    {
       "title": "Excelsia",
       "preview": "https://assets.ppy.sh/artists/466/Excelsia/ak%2Bq - Excelsia.mp3",
       "ranked_modes": [
@@ -77,12 +89,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "chromastellia",
-      "preview": "https://assets.ppy.sh/artists/466/chromastellia/ak%2Bq - chromastellia.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "chronos_visionia",
       "preview": "https://assets.ppy.sh/artists/466/Songs/ak%2Bq - chronos%27visionia.mp3",
       "ranked_modes": [],
@@ -107,5 +113,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:06:28Z"
+  "updated_at": "2026-11-30T12:29:47Z"
 }

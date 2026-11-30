@@ -126,7 +126,8 @@
       ],
       "beatmapset_ids_by_mode": {
         "osu": [
-          1173552
+          1173552,
+          2574791
         ]
       }
     },
@@ -206,5 +207,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:15:11Z"
+  "updated_at": "2026-11-30T12:38:35Z"
 }

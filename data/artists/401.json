@@ -3,6 +3,18 @@
   "name": "Akiri",
   "tracks": [
     {
+      "title": "Akiri feat. Celadon - Project: Spacefarers",
+      "preview": "https://assets.ppy.sh/artists/401/Star System Rewrite/Akiri_feat._Celadon_-_Project_Spacefarers.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2462810
+        ]
+      }
+    },
+    {
       "title": "Akiri feat. InabaYap - Tonight We Fly",
       "preview": "https://assets.ppy.sh/artists/401/Tonight We Fly/Akiri feat. InabaYap - Tonight We Fly.mp3",
       "ranked_modes": [
@@ -43,9 +55,13 @@
       "title": "BilliumMoto x Akiri - Cryochemistry",
       "preview": "https://assets.ppy.sh/artists/401/Cryochemistry/BilliumMoto x Akiri - Cryochemistry.mp3",
       "ranked_modes": [
-        "mania"
+        "mania",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "taiko": [
+          2310911
+        ],
         "mania": [
           2577628
         ]
@@ -71,6 +87,7 @@
       ],
       "beatmapset_ids_by_mode": {
         "taiko": [
+          2598483,
           2598489
         ]
       }
@@ -80,9 +97,13 @@
       "preview": "https://assets.ppy.sh/artists/401/Songs/Akiri - Don_t Let Go.mp3",
       "ranked_modes": [
         "mania",
+        "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2527128
+        ],
         "taiko": [
           2378998
         ],
@@ -286,6 +307,18 @@
       }
     },
     {
+      "title": "This Is ERA",
+      "preview": "https://assets.ppy.sh/artists/401/Songs/Akiri - This Is ERA.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2626706
+        ]
+      }
+    },
+    {
       "title": "Thursday",
       "preview": "https://assets.ppy.sh/artists/401/Your Moms Revenge/Akiri - Thursday.mp3",
       "ranked_modes": [
@@ -332,12 +365,6 @@
     {
       "title": "Akiri & sugosugiii - To Flowers That Wilted",
       "preview": "https://assets.ppy.sh/artists/401/Songs/Akiri__sugosugiii_-_To_Flowers_That_Wilted.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "Akiri feat. Celadon - Project: Spacefarers",
-      "preview": "https://assets.ppy.sh/artists/401/Star System Rewrite/Akiri_feat._Celadon_-_Project_Spacefarers.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     },
@@ -726,12 +753,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "This Is ERA",
-      "preview": "https://assets.ppy.sh/artists/401/Songs/Akiri - This Is ERA.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Vespera Stella",
       "preview": "https://assets.ppy.sh/artists/401/Songs/Akiri_-_Vespera_Stella.mp3",
       "ranked_modes": [],
@@ -756,5 +777,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:06:33Z"
+  "updated_at": "2026-11-30T12:29:51Z"
 }

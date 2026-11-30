@@ -23,6 +23,18 @@
       }
     },
     {
+      "title": "CHIBORG KYOKO",
+      "preview": "https://assets.ppy.sh/artists/149/AVANTDEMIC/URBANGARDE - CHIBORG KYOKO.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2618745
+        ]
+      }
+    },
+    {
       "title": "CLUB27",
       "preview": "https://assets.ppy.sh/artists/149/AVANTDEMIC/URBANGARDE - CLUB27.mp3",
       "ranked_modes": [
@@ -31,6 +43,18 @@
       "beatmapset_ids_by_mode": {
         "osu": [
           2260003
+        ]
+      }
+    },
+    {
+      "title": "DARK RIDE",
+      "preview": "https://assets.ppy.sh/artists/149/AVANTDEMIC/URBANGARDE - DARK RIDE.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2610547
         ]
       }
     },
@@ -47,23 +71,11 @@
       }
     },
     {
-      "title": "CHIBORG KYOKO",
-      "preview": "https://assets.ppy.sh/artists/149/AVANTDEMIC/URBANGARDE - CHIBORG KYOKO.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "DARK RIDE",
-      "preview": "https://assets.ppy.sh/artists/149/AVANTDEMIC/URBANGARDE - DARK RIDE.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "KAMING OUT",
       "preview": "https://assets.ppy.sh/artists/149/AVANTDEMIC/URBANGARDE - KAMING OUT.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:18:19Z"
+  "updated_at": "2026-11-30T12:41:41Z"
 }

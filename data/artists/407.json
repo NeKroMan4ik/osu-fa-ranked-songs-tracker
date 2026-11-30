@@ -31,6 +31,30 @@
       }
     },
     {
+      "title": "Curtain Call",
+      "preview": "https://assets.ppy.sh/artists/407/Songs/Cansol - Curtain Call.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2599040
+        ]
+      }
+    },
+    {
+      "title": "Jazz Invasion",
+      "preview": "https://assets.ppy.sh/artists/407/Songs/Cansol_-_Jazz_Invasion.mp3",
+      "ranked_modes": [
+        "fruits"
+      ],
+      "beatmapset_ids_by_mode": {
+        "fruits": [
+          2599942
+        ]
+      }
+    },
+    {
       "title": "Once Again (VIP)",
       "preview": "https://assets.ppy.sh/artists/407/Songs/Cansol - Once Again (VIP).mp3",
       "ranked_modes": [
@@ -88,23 +112,11 @@
       }
     },
     {
-      "title": "Curtain Call",
-      "preview": "https://assets.ppy.sh/artists/407/Songs/Cansol - Curtain Call.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "Jazz Invasion",
-      "preview": "https://assets.ppy.sh/artists/407/Songs/Cansol_-_Jazz_Invasion.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Once Again",
       "preview": "https://assets.ppy.sh/artists/407/Songs/Cansol - Once Again.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:07:57Z"
+  "updated_at": "2026-11-30T12:31:17Z"
 }

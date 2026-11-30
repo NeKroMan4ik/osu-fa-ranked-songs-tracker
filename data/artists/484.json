@@ -74,9 +74,13 @@
       "title": "L0 -the conclusion-",
       "preview": "https://assets.ppy.sh/artists/484/Shota Paradise/Ice - L0 -the conclusion-.mp3",
       "ranked_modes": [
-        "mania"
+        "mania",
+        "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2608454
+        ],
         "mania": [
           2458513
         ]
@@ -144,6 +148,18 @@
         ],
         "osu": [
           750363
+        ]
+      }
+    },
+    {
+      "title": "Parodia Sonatina Var.II",
+      "preview": "https://assets.ppy.sh/artists/484/Songs/Ice - Parodia Sonatina Var.II.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2611638
         ]
       }
     },
@@ -232,12 +248,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Parodia Sonatina Var.II",
-      "preview": "https://assets.ppy.sh/artists/484/Songs/Ice - Parodia Sonatina Var.II.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Precipitation",
       "preview": "https://assets.ppy.sh/artists/484/Entrance/Ice - Precipitation.mp3",
       "ranked_modes": [],
@@ -256,5 +266,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:10:44Z"
+  "updated_at": "2026-11-30T12:34:08Z"
 }

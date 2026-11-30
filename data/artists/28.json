@@ -62,8 +62,14 @@
     {
       "title": "Key",
       "preview": "https://assets.ppy.sh/artists/28/previews/622.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2603530
+        ]
+      }
     },
     {
       "title": "Particle Arts",
@@ -72,5 +78,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:18:30Z"
+  "updated_at": "2026-11-30T12:41:53Z"
 }

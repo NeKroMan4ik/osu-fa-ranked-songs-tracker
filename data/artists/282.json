@@ -122,9 +122,13 @@
       "title": "Ripples (DJ Noriken Remix)",
       "preview": "https://assets.ppy.sh/artists/282/Songs/aran - Ripples (DJ Noriken Remix).mp3",
       "ranked_modes": [
+        "mania",
         "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "mania": [
+          2489538
+        ],
         "osu": [
           382686,
           1898876
@@ -210,5 +214,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:06:59Z"
+  "updated_at": "2026-11-30T12:30:17Z"
 }

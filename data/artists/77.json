@@ -106,9 +106,13 @@
       "preview": "https://assets.ppy.sh/artists/77/Songs/MIMI_-_Kuu_ni_Naru.mp3",
       "ranked_modes": [
         "mania",
-        "osu"
+        "osu",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "taiko": [
+          2586376
+        ],
         "mania": [
           1790742,
           2125494
@@ -192,11 +196,31 @@
       "title": "MIMI feat. KAFU - Hanataba",
       "preview": "https://assets.ppy.sh/artists/77/Songs/MIMI_feat._KAFU_-_Hanataba.mp3",
       "ranked_modes": [
-        "osu"
+        "mania",
+        "osu",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "mania": [
+          2585848
+        ],
+        "taiko": [
+          2606801
+        ],
         "osu": [
           1946263
+        ]
+      }
+    },
+    {
+      "title": "MIMI feat. KAFU - Ima wa Ii nda yo.",
+      "preview": "https://assets.ppy.sh/artists/77/Songs/MIMI_feat._KAFU_-_Ima_wa_Ii_nda_yo..mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2587062
         ]
       }
     },
@@ -204,9 +228,13 @@
       "title": "MIMI feat. KAFU - Issee noo de",
       "preview": "https://assets.ppy.sh/artists/77/Songs/MIMI_feat._KAFU_-_Issee_noo_de.mp3",
       "ranked_modes": [
-        "osu"
+        "osu",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "taiko": [
+          2584628
+        ],
         "osu": [
           1546834
         ]
@@ -228,10 +256,14 @@
       "title": "MIMI feat. SEKAI - Escape",
       "preview": "https://assets.ppy.sh/artists/77/Songs/MIMI_feat._SEKAI_-_Escape.mp3",
       "ranked_modes": [
+        "mania",
         "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "mania": [
+          2599437
+        ],
         "taiko": [
           2237420
         ],
@@ -493,17 +525,11 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "MIMI feat. KAFU - Ima wa Ii nda yo.",
-      "preview": "https://assets.ppy.sh/artists/77/Songs/MIMI_feat._KAFU_-_Ima_wa_Ii_nda_yo..mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Soshite Yoruto Tomoru",
       "preview": "https://assets.ppy.sh/artists/77/previews/3022.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:13:24Z"
+  "updated_at": "2026-11-30T12:36:47Z"
 }

@@ -3,6 +3,18 @@
   "name": "BLANKFIELD",
   "tracks": [
     {
+      "title": "Before He Dies",
+      "preview": "https://assets.ppy.sh/artists/80/previews/2118.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2610601
+        ]
+      }
+    },
+    {
       "title": "Border Of Life",
       "preview": "https://assets.ppy.sh/artists/80/previews/2134.mp3",
       "ranked_modes": [
@@ -121,12 +133,6 @@
           1201974
         ]
       }
-    },
-    {
-      "title": "Before He Dies",
-      "preview": "https://assets.ppy.sh/artists/80/previews/2118.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
     },
     {
       "title": "Betrayal of the Eiya",
@@ -261,5 +267,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:07:35Z"
+  "updated_at": "2026-11-30T12:30:53Z"
 }

@@ -1,0 +1,49 @@
+{
+  "id": 582,
+  "name": "Frypt",
+  "tracks": [
+    {
+      "title": "Agony",
+      "preview": "https://assets.ppy.sh/artists/582/Agony %26 The Angels Deterioration/Frypt - Agony.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Downslide",
+      "preview": "https://assets.ppy.sh/artists/582/Relics/Frypt - Downslide.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Escape",
+      "preview": "https://assets.ppy.sh/artists/582/Relics/Frypt - Escape.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Ethereal",
+      "preview": "https://assets.ppy.sh/artists/582/Relics/Frypt - Ethereal.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "FILTER FOCUS",
+      "preview": "https://assets.ppy.sh/artists/582/Relics/Frypt_-_FILTER_FOCUS.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Moonlight Caustic",
+      "preview": "https://assets.ppy.sh/artists/582/Relics/Frypt - Moonlight Caustic.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "The Angel's Deterioration",
+      "preview": "https://assets.ppy.sh/artists/582/Agony %26 The Angels Deterioration/Frypt - The Angel%27s Deterioration.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    }
+  ],
+  "updated_at": "2026-11-30T12:33:09Z"
+}

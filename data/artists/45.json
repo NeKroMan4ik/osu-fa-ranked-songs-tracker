@@ -386,11 +386,12 @@
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          1780135,
+          2355444
+        ],
         "fruits": [
           2239310
-        ],
-        "osu": [
-          1780135
         ],
         "taiko": [
           452051
@@ -1092,6 +1093,12 @@
       "beatmapset_ids_by_mode": {}
     },
     {
+      "title": "The World Stands Frozen",
+      "preview": "https://assets.ppy.sh/artists/45/Songs/UNDEAD_CORPORATION_-_The_World_Stands_Frozen.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
       "title": "This is war",
       "preview": "https://assets.ppy.sh/artists/45/previews/1136.mp3",
       "ranked_modes": [],
@@ -1170,5 +1177,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:18:15Z"
+  "updated_at": "2026-11-30T12:41:37Z"
 }

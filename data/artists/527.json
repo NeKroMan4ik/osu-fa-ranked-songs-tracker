@@ -66,6 +66,18 @@
       }
     },
     {
+      "title": "Laur feat. Risa Yuzuki - Megaera",
+      "preview": "https://assets.ppy.sh/artists/527/Songs/Laur_feat._Risa_Yuzuki_-_Megaera.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2568010
+        ]
+      }
+    },
+    {
       "title": "Laur vs. CK - Lost Civilization",
       "preview": "https://assets.ppy.sh/artists/527/Songs/Laur vs. CK - Lost Civilization.mp3",
       "ranked_modes": [
@@ -113,6 +125,18 @@
         ],
         "fruits": [
           1213868
+        ]
+      }
+    },
+    {
+      "title": "Quaerite Veritatis",
+      "preview": "https://assets.ppy.sh/artists/527/Songs/Laur - Quaerite Veritatis.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2562193
         ]
       }
     },
@@ -294,20 +318,8 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Laur feat. Risa Yuzuki - Megaera",
-      "preview": "https://assets.ppy.sh/artists/527/Songs/Laur_feat._Risa_Yuzuki_-_Megaera.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Laur feat. Sennzai - Lure",
       "preview": "https://assets.ppy.sh/artists/527/Songs/Laur_feat._Sennzai_-_Lure.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "Quaerite Veritatis",
-      "preview": "https://assets.ppy.sh/artists/527/Songs/Laur - Quaerite Veritatis.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     },
@@ -324,5 +336,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:12:15Z"
+  "updated_at": "2026-11-30T12:35:40Z"
 }

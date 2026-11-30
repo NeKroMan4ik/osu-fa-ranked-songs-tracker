@@ -6,9 +6,13 @@
       "title": "Greenlights Serenade",
       "preview": "https://assets.ppy.sh/artists/104/previews/2747.mp3",
       "ranked_modes": [
-        "mania"
+        "mania",
+        "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2369831
+        ],
         "mania": [
           2399964
         ]
@@ -18,9 +22,13 @@
       "title": "Hey William (New Translation)",
       "preview": "https://assets.ppy.sh/artists/104/previews/2754.mp3",
       "ranked_modes": [
+        "fruits",
         "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "fruits": [
+          2610086
+        ],
         "osu": [
           1409184
         ]
@@ -90,9 +98,13 @@
       "title": "Snow Drive (01.23)",
       "preview": "https://assets.ppy.sh/artists/104/previews/2756.mp3",
       "ranked_modes": [
+        "fruits",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "fruits": [
+          2482331
+        ],
         "taiko": [
           1274884,
           2566807
@@ -243,5 +255,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:14:32Z"
+  "updated_at": "2026-11-30T12:37:56Z"
 }

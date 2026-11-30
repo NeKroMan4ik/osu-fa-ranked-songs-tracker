@@ -139,6 +139,30 @@
       }
     },
     {
+      "title": "Shield",
+      "preview": "https://assets.ppy.sh/artists/32/Shield/onumi - Shield.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2460627
+        ]
+      }
+    },
+    {
+      "title": "spider tank",
+      "preview": "https://assets.ppy.sh/artists/32/previews/3034.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2598312
+        ]
+      }
+    },
+    {
       "title": "Succubi",
       "preview": "https://assets.ppy.sh/artists/32/previews/809.mp3",
       "ranked_modes": [
@@ -187,18 +211,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Shield",
-      "preview": "https://assets.ppy.sh/artists/32/Shield/onumi - Shield.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "spider tank",
-      "preview": "https://assets.ppy.sh/artists/32/previews/3034.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "STOCKHOLM SYNDROME",
       "preview": "https://assets.ppy.sh/artists/32/previews/808.mp3",
       "ranked_modes": [],
@@ -211,5 +223,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:14:34Z"
+  "updated_at": "2026-11-30T12:37:57Z"
 }

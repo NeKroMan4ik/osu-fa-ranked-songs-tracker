@@ -1,0 +1,44 @@
+{
+  "id": 571,
+  "name": "adamyes",
+  "tracks": [
+    {
+      "title": "Just Disappear",
+      "preview": "https://assets.ppy.sh/artists/571/Songs/adamyes - Just Disappear.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2471644,
+          2478325
+        ]
+      }
+    },
+    {
+      "title": "Saki Nobashi",
+      "preview": "https://assets.ppy.sh/artists/571/Songs/adamyes - Saki Nobashi.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2472543
+        ]
+      }
+    },
+    {
+      "title": "Breakcore BS",
+      "preview": "https://assets.ppy.sh/artists/571/Songs/adamyes - Breakcore BS.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Kuroi Inu",
+      "preview": "https://assets.ppy.sh/artists/571/Songs/adamyes - Kuroi Inu.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    }
+  ],
+  "updated_at": "2026-11-30T12:29:32Z"
+}

@@ -31,9 +31,13 @@
       "title": "Jade Serenity",
       "preview": "https://assets.ppy.sh/artists/521/Songs/voira - Jade Serenity.mp3",
       "ranked_modes": [
+        "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2644111
+        ],
         "taiko": [
           2526975
         ]
@@ -88,5 +92,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:18:33Z"
+  "updated_at": "2026-11-30T12:41:56Z"
 }

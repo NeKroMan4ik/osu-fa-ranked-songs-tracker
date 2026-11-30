@@ -18,9 +18,13 @@
       "title": "Sasuke Haraguchi feat. Kasane Teto - Hontono",
       "preview": "https://assets.ppy.sh/artists/561/Songs/Sasuke Haraguchi feat. Kasane Teto - Hontono.mp3",
       "ranked_modes": [
+        "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2193037
+        ],
         "taiko": [
           2180898
         ]
@@ -66,17 +70,23 @@
       }
     },
     {
+      "title": "TAKER TAKER",
+      "preview": "https://assets.ppy.sh/artists/561/Songs/Sasuke_Haraguchi_-_TAKER_TAKER.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2616630
+        ]
+      }
+    },
+    {
       "title": "Sasuke Haraguchi feat. Kasane Teto - HITO Mania",
       "preview": "https://assets.ppy.sh/artists/561/Songs/Sasuke Haraguchi feat. Kasane Teto - HITO Mania.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "TAKER TAKER",
-      "preview": "https://assets.ppy.sh/artists/561/Songs/Sasuke_Haraguchi_-_TAKER_TAKER.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:16:09Z"
+  "updated_at": "2026-11-30T12:39:32Z"
 }

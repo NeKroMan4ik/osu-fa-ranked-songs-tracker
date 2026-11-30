@@ -15,6 +15,18 @@
       }
     },
     {
+      "title": "Cache",
+      "preview": "https://assets.ppy.sh/artists/427/Songs/WangleLine_-_Cache.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2470389
+        ]
+      }
+    },
+    {
       "title": "Dice",
       "preview": "https://assets.ppy.sh/artists/427/Songs/WangleLine_-_Dice.mp3",
       "ranked_modes": [
@@ -51,7 +63,8 @@
       ],
       "beatmapset_ids_by_mode": {
         "mania": [
-          2489140
+          2489140,
+          2509307
         ],
         "taiko": [
           2458039
@@ -167,12 +180,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Cache",
-      "preview": "https://assets.ppy.sh/artists/427/Songs/WangleLine_-_Cache.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Chicken Nugget",
       "preview": "https://assets.ppy.sh/artists/427/Songs/WangleLine_-_Chicken_Nugget.mp3",
       "ranked_modes": [],
@@ -275,5 +282,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:18:36Z"
+  "updated_at": "2026-11-30T12:41:58Z"
 }

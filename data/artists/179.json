@@ -51,6 +51,18 @@
       }
     },
     {
+      "title": "Kaleido Parade",
+      "preview": "https://assets.ppy.sh/artists/179/11th Album 「Kaleido Parade」/ABSOLUTE CASTAWAY - Kaleido Parade.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2638469
+        ]
+      }
+    },
+    {
       "title": "Kanjou no Namae",
       "preview": "https://assets.ppy.sh/artists/179/12th Album 「Toushin Gengi」/ABSOLUTE CASTAWAY - Kanjou no Namae.mp3",
       "ranked_modes": [
@@ -372,12 +384,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Kaleido Parade",
-      "preview": "https://assets.ppy.sh/artists/179/11th Album 「Kaleido Parade」/ABSOLUTE CASTAWAY - Kaleido Parade.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Kamidanomi Etcetera",
       "preview": "https://assets.ppy.sh/artists/179/11th Album 「Kaleido Parade」/ABSOLUTE CASTAWAY - Kamidanomi Etcetera.mp3",
       "ranked_modes": [],
@@ -504,5 +510,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:06:11Z"
+  "updated_at": "2026-11-30T12:29:28Z"
 }

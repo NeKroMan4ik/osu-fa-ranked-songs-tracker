@@ -3,6 +3,34 @@
   "name": "Exsy",
   "tracks": [
     {
+      "title": "Re:drawers feat. Kasane Teto & KAFU",
+      "preview": "https://assets.ppy.sh/artists/568/Re%27drawers/Exsy - Redrawers feat. Kasane Teto %26 KAFU.mp3",
+      "ranked_modes": [
+        "osu",
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2635485
+        ],
+        "osu": [
+          2415230
+        ]
+      }
+    },
+    {
+      "title": "Unbalance.",
+      "preview": "https://assets.ppy.sh/artists/568/Unbalance/Exsy - Unbalance..mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2630544
+        ]
+      }
+    },
+    {
       "title": "Ambience.",
       "preview": "https://assets.ppy.sh/artists/568/Ambience/Exsy - Ambience..mp3",
       "ranked_modes": [],
@@ -21,12 +49,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Re:drawers feat. Kasane Teto & KAFU",
-      "preview": "https://assets.ppy.sh/artists/568/Re%27drawers/Exsy - Redrawers feat. Kasane Teto %26 KAFU.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Section Beta",
       "preview": "https://assets.ppy.sh/artists/568/Section %CE%B2/Exsy - Section Beta.mp3",
       "ranked_modes": [],
@@ -37,13 +59,7 @@
       "preview": "https://assets.ppy.sh/artists/568/Sunken Memory/Exsy - Sunken Memory.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "Unbalance.",
-      "preview": "https://assets.ppy.sh/artists/568/Unbalance/Exsy - Unbalance..mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:09:23Z"
+  "updated_at": "2026-11-30T12:32:44Z"
 }

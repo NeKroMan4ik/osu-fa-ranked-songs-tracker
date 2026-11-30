@@ -47,10 +47,14 @@
       "title": "Tetrastructural Minds",
       "preview": "https://assets.ppy.sh/artists/158/Outer Isolation/Vektor - Tetrastructural Minds.mp3",
       "ranked_modes": [
+        "fruits",
         "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "fruits": [
+          2604819
+        ],
         "osu": [
           361035,
           2427971
@@ -139,12 +143,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Psychotropia",
-      "preview": "https://assets.ppy.sh/artists/158/Terminal Redux/Vektor - Psychotropia.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Pteropticon",
       "preview": "https://assets.ppy.sh/artists/158/Terminal Redux/Vektor - Pteropticon.mp3",
       "ranked_modes": [],
@@ -169,5 +167,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:18:26Z"
+  "updated_at": "2026-11-30T12:41:48Z"
 }

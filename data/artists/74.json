@@ -51,6 +51,30 @@
       }
     },
     {
+      "title": "Kato",
+      "preview": "https://assets.ppy.sh/artists/74/previews/2009.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2616700
+        ]
+      }
+    },
+    {
+      "title": "Melco, Melco",
+      "preview": "https://assets.ppy.sh/artists/74/previews/2010.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2636207
+        ]
+      }
+    },
+    {
       "title": "Ooi",
       "preview": "https://assets.ppy.sh/artists/74/previews/2011.mp3",
       "ranked_modes": [
@@ -93,23 +117,11 @@
       }
     },
     {
-      "title": "Kato",
-      "preview": "https://assets.ppy.sh/artists/74/previews/2009.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "Melco, Melco",
-      "preview": "https://assets.ppy.sh/artists/74/previews/2010.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Ping",
       "preview": "https://assets.ppy.sh/artists/74/previews/2012.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:14:27Z"
+  "updated_at": "2026-11-30T12:37:50Z"
 }

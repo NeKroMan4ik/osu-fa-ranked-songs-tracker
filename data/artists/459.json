@@ -104,6 +104,10 @@
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "taiko": [
+          2212374,
+          2461631
+        ],
         "mania": [
           2069235,
           2099753,
@@ -117,9 +121,6 @@
           2236074,
           2455877,
           2527467
-        ],
-        "taiko": [
-          2212374
         ]
       }
     },
@@ -155,13 +156,18 @@
       "ranked_modes": [
         "fruits",
         "mania",
-        "osu"
+        "osu",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
         "osu": [
           2332074,
           2338391,
-          2409171
+          2409171,
+          2503363
+        ],
+        "taiko": [
+          2326352
         ],
         "mania": [
           2325151,
@@ -192,9 +198,17 @@
       "preview": "https://assets.ppy.sh/artists/459/Signal/Ludicin - Signal.mp3",
       "ranked_modes": [
         "fruits",
-        "mania"
+        "mania",
+        "osu",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2577760
+        ],
+        "taiko": [
+          2615473
+        ],
         "fruits": [
           2354094
         ],
@@ -228,5 +242,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:12:44Z"
+  "updated_at": "2026-11-30T12:36:09Z"
 }

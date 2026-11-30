@@ -3,6 +3,18 @@
   "name": "Badly Wood Cup",
   "tracks": [
     {
+      "title": "AAAA - reach for your victory!!!",
+      "preview": "https://assets.ppy.sh/artists/441/Songs/AAAA - reach for your victory!!!.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2227145
+        ]
+      }
+    },
+    {
       "title": "DJ Raisei - ReDIVE NEURON",
       "preview": "https://assets.ppy.sh/artists/441/Songs/DJ Raisei - ReDIVE NEURON.mp3",
       "ranked_modes": [
@@ -97,13 +109,7 @@
           2214270
         ]
       }
-    },
-    {
-      "title": "AAAA - reach for your victory!!!",
-      "preview": "https://assets.ppy.sh/artists/441/Songs/AAAA - reach for your victory!!!.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:07:21Z"
+  "updated_at": "2026-11-30T12:30:40Z"
 }

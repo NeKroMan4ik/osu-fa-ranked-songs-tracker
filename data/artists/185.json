@@ -18,9 +18,13 @@
       "title": "Abendstern",
       "preview": "https://assets.ppy.sh/artists/185/Songs/seatrus_-_Abendstern.mp3",
       "ranked_modes": [
-        "mania"
+        "mania",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "taiko": [
+          2611765
+        ],
         "mania": [
           2127527,
           2325707
@@ -100,9 +104,13 @@
       "preview": "https://assets.ppy.sh/artists/185/Songs/seatrus_-_Diossido_di_Carbonio.mp3",
       "ranked_modes": [
         "mania",
+        "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2613889
+        ],
         "mania": [
           2194018
         ],
@@ -224,6 +232,18 @@
       }
     },
     {
+      "title": "HydroMe+eor",
+      "preview": "https://assets.ppy.sh/artists/185/Songs/seatrus - HydroMe%2Beor.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2085566
+        ]
+      }
+    },
+    {
       "title": "ILLEGAL LEGACY",
       "preview": "https://assets.ppy.sh/artists/185/Songs/seatrus - ILLEGAL LEGACY.mp3",
       "ranked_modes": [
@@ -237,6 +257,18 @@
         ],
         "taiko": [
           1934878
+        ]
+      }
+    },
+    {
+      "title": "kuro+seatrus - Bellum",
+      "preview": "https://assets.ppy.sh/artists/185/Songs/kuro%2Bseatrus - Bellum.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2222587
         ]
       }
     },
@@ -414,6 +446,30 @@
       }
     },
     {
+      "title": "Tabula Rasa",
+      "preview": "https://assets.ppy.sh/artists/185/Songs/seatrus_-_Tabula_Rasa.mp3",
+      "ranked_modes": [
+        "fruits"
+      ],
+      "beatmapset_ids_by_mode": {
+        "fruits": [
+          2569980
+        ]
+      }
+    },
+    {
+      "title": "TEMP3ST",
+      "preview": "https://assets.ppy.sh/artists/185/Songs/seatrus_-_TEMP3ST.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2604095
+        ]
+      }
+    },
+    {
       "title": "TH3 5UMMONERS",
       "preview": "https://assets.ppy.sh/artists/185/Songs/seatrus - TH3 5UMMONERS.mp3",
       "ranked_modes": [
@@ -422,6 +478,18 @@
       "beatmapset_ids_by_mode": {
         "osu": [
           1497954
+        ]
+      }
+    },
+    {
+      "title": "The Daybreak Will Never Come Again. (\"rampagE\" long vEr.)",
+      "preview": "https://assets.ppy.sh/artists/185/E/seatrus - The Daybreak Will Never Come Again. (rampagE long vEr.).mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2599811
         ]
       }
     },
@@ -446,6 +514,18 @@
       "beatmapset_ids_by_mode": {
         "osu": [
           1575193
+        ]
+      }
+    },
+    {
+      "title": "Welcome to the New World",
+      "preview": "https://assets.ppy.sh/artists/185/Songs/seatrus_-_Welcome_to_the_New_World.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2625452
         ]
       }
     },
@@ -600,12 +680,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "HydroMe+eor",
-      "preview": "https://assets.ppy.sh/artists/185/Songs/seatrus - HydroMe%2Beor.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "In The Scapes",
       "preview": "https://assets.ppy.sh/artists/185/Songs/seatrus - In The Scapes.mp3",
       "ranked_modes": [],
@@ -620,12 +694,6 @@
     {
       "title": "Kokan Sensou",
       "preview": "https://assets.ppy.sh/artists/185/Songs/seatrus_-_Kokan_Sensou.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "kuro+seatrus - Bellum",
-      "preview": "https://assets.ppy.sh/artists/185/Songs/kuro%2Bseatrus - Bellum.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     },
@@ -744,32 +812,14 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Tabula Rasa",
-      "preview": "https://assets.ppy.sh/artists/185/Songs/seatrus_-_Tabula_Rasa.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "TanglePurge",
       "preview": "https://assets.ppy.sh/artists/185/Songs/seatrus - TanglePurge.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "TEMP3ST",
-      "preview": "https://assets.ppy.sh/artists/185/Songs/seatrus_-_TEMP3ST.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "The Burned Tableau",
       "preview": "https://assets.ppy.sh/artists/185/Songs/seatrus - The Burned Tableau.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "The Daybreak Will Never Come Again. (\"rampagE\" long vEr.)",
-      "preview": "https://assets.ppy.sh/artists/185/E/seatrus - The Daybreak Will Never Come Again. (rampagE long vEr.).mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     },
@@ -784,13 +834,7 @@
       "preview": "https://assets.ppy.sh/artists/185/Honey Trap/seatrus_-_Weekend_Extravagance_XD.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "Welcome to the New World",
-      "preview": "https://assets.ppy.sh/artists/185/Songs/seatrus_-_Welcome_to_the_New_World.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:16:15Z"
+  "updated_at": "2026-11-30T12:39:38Z"
 }

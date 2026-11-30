@@ -3,6 +3,18 @@
   "name": "AAAA",
   "tracks": [
     {
+      "title": "8bit Shooting Star*",
+      "preview": "https://assets.ppy.sh/artists/301/Songs/AAAA - 8bit Shooting Star.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2603140
+        ]
+      }
+    },
+    {
       "title": "aa...hisuichazuke... - steganography",
       "preview": "https://assets.ppy.sh/artists/301/Songs/aa...hisuichazuke..._-_steganography.mp3",
       "ranked_modes": [
@@ -32,7 +44,8 @@
       ],
       "beatmapset_ids_by_mode": {
         "mania": [
-          2600839
+          2600839,
+          2603871
         ]
       }
     },
@@ -317,17 +330,11 @@
       }
     },
     {
-      "title": "8bit Shooting Star*",
-      "preview": "https://assets.ppy.sh/artists/301/Songs/AAAA - 8bit Shooting Star.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Lobelia",
       "preview": "https://assets.ppy.sh/artists/301/Stardusts in my Memory Card/AAAA - Lobelia.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:06:10Z"
+  "updated_at": "2026-11-30T12:29:27Z"
 }

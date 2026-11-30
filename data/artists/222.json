@@ -175,6 +175,23 @@
       }
     },
     {
+      "title": "Zankyou no Requiem",
+      "preview": "https://assets.ppy.sh/artists/222/Zankyou no Chinkonka/KINEMA106_-_Zankyou_no_Requiem.mp3",
+      "ranked_modes": [
+        "osu",
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2418426,
+          2570654
+        ],
+        "taiko": [
+          724949
+        ]
+      }
+    },
+    {
       "title": "Aizou Dilemma",
       "preview": "https://assets.ppy.sh/artists/222/Songs/KINEMA106 - Aizou Dilemma.mp3",
       "ranked_modes": [],
@@ -311,13 +328,7 @@
       "preview": "https://assets.ppy.sh/artists/222/Setsugetsuka/KINEMA106 - Yoru no Shinkirou.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "Zankyou no Chinkonka",
-      "preview": "https://assets.ppy.sh/artists/222/Zankyou no Chinkonka/KINEMA106 - Zankyou no Chinkonka.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:11:42Z"
+  "updated_at": "2026-11-30T12:35:06Z"
 }

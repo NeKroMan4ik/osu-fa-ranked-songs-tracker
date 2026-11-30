@@ -49,9 +49,13 @@
       "title": "R",
       "preview": "https://assets.ppy.sh/artists/249/R/Plum - R.mp3",
       "ranked_modes": [
-        "mania"
+        "mania",
+        "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2583965
+        ],
         "mania": [
           1624402
         ]
@@ -130,5 +134,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:15:01Z"
+  "updated_at": "2026-11-30T12:38:25Z"
 }

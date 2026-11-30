@@ -39,9 +39,14 @@
       "title": "MisoilePunch ~Mikan Shirugake~ - Whyte pain",
       "preview": "https://assets.ppy.sh/artists/239/Songs/MisoilePunch %7EMikan Shirugake%7E - Whyte pain.mp3",
       "ranked_modes": [
-        "fruits"
+        "fruits",
+        "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2522083,
+          2564707
+        ],
         "fruits": [
           2067096
         ]
@@ -113,5 +118,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:13:29Z"
+  "updated_at": "2026-11-30T12:36:52Z"
 }

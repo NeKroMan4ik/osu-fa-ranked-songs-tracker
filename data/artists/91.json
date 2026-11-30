@@ -63,6 +63,18 @@
       }
     },
     {
+      "title": "Kislorod",
+      "preview": "https://assets.ppy.sh/artists/91/previews/2411.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2624855
+        ]
+      }
+    },
+    {
       "title": "Redstar",
       "preview": "https://assets.ppy.sh/artists/91/previews/2420.mp3",
       "ranked_modes": [
@@ -174,12 +186,6 @@
     {
       "title": "Jackie",
       "preview": "https://assets.ppy.sh/artists/91/previews/2410.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "Kislorod",
-      "preview": "https://assets.ppy.sh/artists/91/previews/2411.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     },
@@ -304,5 +310,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:15:25Z"
+  "updated_at": "2026-11-30T12:38:49Z"
 }

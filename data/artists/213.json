@@ -3,6 +3,18 @@
   "name": "linear ring",
   "tracks": [
     {
+      "title": "bloo cat, bloo",
+      "preview": "https://assets.ppy.sh/artists/213/Songs/linear ring - bloo cat%2C bloo.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2610887
+        ]
+      }
+    },
+    {
       "title": "Can you hear me?",
       "preview": "https://assets.ppy.sh/artists/213/Songs/linear ring - Can you hear me.mp3",
       "ranked_modes": [
@@ -106,17 +118,17 @@
       }
     },
     {
-      "title": "bloo cat, bloo",
-      "preview": "https://assets.ppy.sh/artists/213/Songs/linear ring - bloo cat%2C bloo.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Yura Yura Lovelight",
       "preview": "https://assets.ppy.sh/artists/213/Songs/linear ring - Yura Yura Lovelight.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2605956
+        ]
+      }
     }
   ],
-  "updated_at": "2026-09-20T21:12:33Z"
+  "updated_at": "2026-11-30T12:35:58Z"
 }

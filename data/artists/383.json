@@ -3,23 +3,6 @@
   "name": "Kou!",
   "tracks": [
     {
-      "title": "Ankh Natron Collider",
-      "preview": "https://assets.ppy.sh/artists/383/Songs/Kou_-_Ankh_Natron_Collider.mp3",
-      "ranked_modes": [
-        "mania",
-        "osu"
-      ],
-      "beatmapset_ids_by_mode": {
-        "osu": [
-          2495564
-        ],
-        "mania": [
-          2432016,
-          2527757
-        ]
-      }
-    },
-    {
       "title": "Frost Walker",
       "preview": "https://assets.ppy.sh/artists/383/Songs/Kou_-_Frost_Walker.mp3",
       "ranked_modes": [
@@ -75,9 +58,17 @@
       "title": "Sanzui",
       "preview": "https://assets.ppy.sh/artists/383/Songs/Kou! - Sanzui.mp3",
       "ranked_modes": [
+        "mania",
+        "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2540819
+        ],
+        "mania": [
+          2634383
+        ],
         "taiko": [
           1902776
         ]
@@ -158,7 +149,13 @@
       "preview": "https://assets.ppy.sh/artists/383/Songs/Kou_-_A.O.Earea_of_effect.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Ankh-Natron Collider",
+      "preview": "https://assets.ppy.sh/artists/383/Songs/Kou_-_Ankh-Natron_Collider.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:11:59Z"
+  "updated_at": "2026-11-30T12:35:23Z"
 }

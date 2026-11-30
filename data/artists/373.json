@@ -103,9 +103,13 @@
       "title": "kaitendaentai - Toki no Ryousen (Supire Remix)",
       "preview": "https://assets.ppy.sh/artists/373/Songs/kaitendaentai - Toki no Ryousen (Supire Remix).mp3",
       "ranked_modes": [
+        "mania",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "mania": [
+          2576239
+        ],
         "taiko": [
           1701020
         ]
@@ -200,5 +204,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:17:13Z"
+  "updated_at": "2026-11-30T12:40:38Z"
 }

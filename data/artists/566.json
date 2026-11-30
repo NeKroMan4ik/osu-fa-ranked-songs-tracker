@@ -19,6 +19,18 @@
       }
     },
     {
+      "title": "The Promise, The Lie - The Lie",
+      "preview": "https://assets.ppy.sh/artists/566/The Promise%2C The Lie/The Promise%2C The Lie - The Lie.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2580472
+        ]
+      }
+    },
+    {
       "title": "countingstars - call me",
       "preview": "https://assets.ppy.sh/artists/566/safe to fall/countingstars - call me.mp3",
       "ranked_modes": [],
@@ -26,7 +38,7 @@
     },
     {
       "title": "countingstars - poison",
-      "preview": "https://assets.ppy.sh/artists/566/poison/countingstars - poison.mp3",
+      "preview": "https://assets.ppy.sh/artists/566/poison/countingstars_-_poison.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     },
@@ -61,12 +73,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "The Promise, The Lie - The Lie",
-      "preview": "https://assets.ppy.sh/artists/566/The Promise%2C The Lie/The Promise%2C The Lie - The Lie.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Versus My Phobia - Athena",
       "preview": "https://assets.ppy.sh/artists/566/Beheading Gods/Versus My Phobia - Athena.mp3",
       "ranked_modes": [],
@@ -91,5 +97,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:10:55Z"
+  "updated_at": "2026-11-30T12:34:19Z"
 }

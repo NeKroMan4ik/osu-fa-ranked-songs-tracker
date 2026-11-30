@@ -97,9 +97,13 @@
       "preview": "https://assets.ppy.sh/artists/38/Songs/BilliumMoto - life flashes before weeb eyes.mp3",
       "ranked_modes": [
         "mania",
+        "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2640403
+        ],
         "mania": [
           985172
         ],
@@ -153,6 +157,18 @@
       "beatmapset_ids_by_mode": {
         "taiko": [
           1576728
+        ]
+      }
+    },
+    {
+      "title": "Stained Satin",
+      "preview": "https://assets.ppy.sh/artists/38/Songs/BilliumMoto_-_Stained_Satin.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2402920
         ]
       }
     },
@@ -241,12 +257,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Stained Satin",
-      "preview": "https://assets.ppy.sh/artists/38/Songs/BilliumMoto_-_Stained_Satin.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "SUPER MWC KART - Purple Palace",
       "preview": "https://assets.ppy.sh/artists/38/Songs/SUPER_MWC_KART_-_Purple_Palace.mp3",
       "ranked_modes": [],
@@ -265,5 +275,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:07:30Z"
+  "updated_at": "2026-11-30T12:30:48Z"
 }

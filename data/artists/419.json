@@ -15,6 +15,18 @@
       }
     },
     {
+      "title": "i will protect you",
+      "preview": "https://assets.ppy.sh/artists/419/life changer 2/633397 - i will protect you.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2613348
+        ]
+      }
+    },
+    {
       "title": "nothing can hurt you now. it's okay, don't worry",
       "preview": "https://assets.ppy.sh/artists/419/rest/633397 - nothing can hurt you now. it_s okay%2C don_t worry.mp3",
       "ranked_modes": [
@@ -23,11 +35,12 @@
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "mania": [
+          2300685,
+          2534021
+        ],
         "osu": [
           2510861
-        ],
-        "mania": [
-          2300685
         ],
         "taiko": [
           2138377
@@ -103,12 +116,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "i will protect you",
-      "preview": "https://assets.ppy.sh/artists/419/life changer 2/633397 - i will protect you.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "in a world without time, would you still be there for me?",
       "preview": "https://assets.ppy.sh/artists/419/rest/633397 - in a world without time%2C would you still be there for me.mp3",
       "ranked_modes": [],
@@ -151,5 +158,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:06:00Z"
+  "updated_at": "2026-11-30T12:29:17Z"
 }

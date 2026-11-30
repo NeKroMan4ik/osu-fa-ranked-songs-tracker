@@ -88,9 +88,13 @@
       "title": "Shibayan feat. nachi - Que ela vem",
       "preview": "https://assets.ppy.sh/artists/432/TOHO BOSSA NOVA 3/Shibayan_feat._nachi_-_Que_ela_vem.mp3",
       "ranked_modes": [
+        "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2607895
+        ],
         "taiko": [
           2525946
         ]
@@ -187,5 +191,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:16:31Z"
+  "updated_at": "2026-11-30T12:39:55Z"
 }

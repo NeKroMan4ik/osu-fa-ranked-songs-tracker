@@ -39,6 +39,18 @@
       }
     },
     {
+      "title": "Story In Everlasting Princess",
+      "preview": "https://assets.ppy.sh/artists/355/You %26 Me/Yokomin_-_Story_In_Everlasting_Princess.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          332130
+        ]
+      }
+    },
+    {
       "title": "Yukari",
       "preview": "https://assets.ppy.sh/artists/355/Songs/Yokomin - Yukari.mp3",
       "ranked_modes": [
@@ -84,12 +96,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Everlasting Princess",
-      "preview": "https://assets.ppy.sh/artists/355/You %26 Me/Yokomin - Story In Everlasting Princess.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Reflected Your Voice",
       "preview": "https://assets.ppy.sh/artists/355/You %26 Me/Yokomin - Reflected Your Voice.mp3",
       "ranked_modes": [],
@@ -102,5 +108,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:19:09Z"
+  "updated_at": "2026-11-30T12:42:30Z"
 }

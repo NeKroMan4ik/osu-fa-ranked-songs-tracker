@@ -114,10 +114,14 @@
       "title": "Fortuna Redux",
       "preview": "https://assets.ppy.sh/artists/15/Kingdom of Silence EP/Fractal Dreamers - Fortuna Redux.mp3",
       "ranked_modes": [
+        "fruits",
         "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "fruits": [
+          2573432
+        ],
         "osu": [
           712974
         ],
@@ -366,5 +370,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:09:41Z"
+  "updated_at": "2026-11-30T12:33:03Z"
 }

@@ -26,10 +26,14 @@
       "title": "Anti Safety Zone",
       "preview": "https://assets.ppy.sh/artists/121/Songs/MYUKKE. - Anti Safety Zone.mp3",
       "ranked_modes": [
+        "fruits",
         "mania",
         "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "fruits": [
+          2601251
+        ],
         "mania": [
           2032982,
           2551900
@@ -267,5 +271,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:13:49Z"
+  "updated_at": "2026-11-30T12:37:12Z"
 }

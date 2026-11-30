@@ -140,9 +140,13 @@
       "title": "Yosuke@KG feat. Aitsuki Nakuru - INFINITE DAYS",
       "preview": "https://assets.ppy.sh/artists/127/Nacollection!/Yosuke%40KG feat. Aitsuki Nakuru - INFINITE DAYS.mp3",
       "ranked_modes": [
-        "osu"
+        "osu",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "taiko": [
+          1359295
+        ],
         "osu": [
           2538845
         ]
@@ -152,9 +156,13 @@
       "title": "Yosuke@KG feat. Aitsuki Nakuru - Monochrome Butterfly",
       "preview": "https://assets.ppy.sh/artists/127/Tokoro Cranist/Yosuke%40KG feat. Aitsuki Nakuru - Monochrome Butterfly.mp3",
       "ranked_modes": [
-        "osu"
+        "osu",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "taiko": [
+          2602608
+        ],
         "osu": [
           770300,
           1458599,
@@ -199,5 +207,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:06:25Z"
+  "updated_at": "2026-11-30T12:29:44Z"
 }

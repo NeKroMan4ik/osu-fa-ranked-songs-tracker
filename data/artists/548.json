@@ -15,6 +15,18 @@
       }
     },
     {
+      "title": "Dust & Rain",
+      "preview": "https://assets.ppy.sh/artists/548/Songs/Adust Rain - Dust %26 Rain.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2598741
+        ]
+      }
+    },
+    {
       "title": "Eleven Stud",
       "preview": "https://assets.ppy.sh/artists/548/Songs/Adust Rain - Eleven Stud.mp3",
       "ranked_modes": [
@@ -77,6 +89,7 @@
       "beatmapset_ids_by_mode": {
         "osu": [
           1201708,
+          2567659,
           2569320
         ],
         "fruits": [
@@ -103,9 +116,13 @@
       "title": "Seven Style",
       "preview": "https://assets.ppy.sh/artists/548/Songs/Adust Rain - Seven Style.mp3",
       "ranked_modes": [
+        "mania",
         "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "mania": [
+          2537197
+        ],
         "osu": [
           930707
         ]
@@ -122,12 +139,6 @@
           1064743
         ]
       }
-    },
-    {
-      "title": "Dust & Rain",
-      "preview": "https://assets.ppy.sh/artists/548/Songs/Adust Rain - Dust %26 Rain.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
     },
     {
       "title": "Judgement of the Sun",
@@ -160,5 +171,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:06:15Z"
+  "updated_at": "2026-11-30T12:29:34Z"
 }

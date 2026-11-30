@@ -5,9 +5,15 @@
     {
       "title": "Risoku",
       "preview": "https://assets.ppy.sh/artists/567/Songs/d.j.xaneiro - Risoku.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2616511
+        ]
+      }
     }
   ],
-  "updated_at": "2026-09-20T21:08:27Z"
+  "updated_at": "2026-11-30T12:31:47Z"
 }

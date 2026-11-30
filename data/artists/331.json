@@ -162,6 +162,18 @@
       }
     },
     {
+      "title": "Ikutoshitsuki",
+      "preview": "https://assets.ppy.sh/artists/331/Songs/Mili - Ikutoshitsuki.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2653730
+        ]
+      }
+    },
+    {
       "title": "Iron Lotus",
       "preview": "https://assets.ppy.sh/artists/331/To Kill a Living Book -for Library of Ruina-/Mili - Iron Lotus.mp3",
       "ranked_modes": [
@@ -406,10 +418,14 @@
       "preview": "https://assets.ppy.sh/artists/331/Miracle Milk/Mili - Utopiosphere -Platonism-.mp3",
       "ranked_modes": [
         "fruits",
+        "mania",
         "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "mania": [
+          2534930
+        ],
         "taiko": [
           2334874
         ],
@@ -436,6 +452,7 @@
           1473909,
           1808152,
           1911093,
+          2181079,
           2348250
         ],
         "mania": [
@@ -521,17 +538,11 @@
       }
     },
     {
-      "title": "Ikutoshitsuki",
-      "preview": "https://assets.ppy.sh/artists/331/Songs/Mili - Ikutoshitsuki.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Mili feat. KIHOW from MYTH & ROID - In Hell We Live, Lament",
       "preview": "https://assets.ppy.sh/artists/331/Songs/Mili feat. KIHOW from MYTH %26 ROID - In Hell We Live%2C Lament.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:13:21Z"
+  "updated_at": "2026-11-30T12:36:44Z"
 }

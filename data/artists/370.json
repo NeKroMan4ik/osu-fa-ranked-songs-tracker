@@ -44,9 +44,13 @@
       "title": "Igorrr & Ruby My Dear - Biquette",
       "preview": "https://assets.ppy.sh/artists/370/Maigre/Igorrr %26 Ruby My Dear - Biquette.mp3",
       "ranked_modes": [
-        "mania"
+        "mania",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "taiko": [
+          2590543
+        ],
         "mania": [
           2375481
         ]
@@ -169,5 +173,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:15:59Z"
+  "updated_at": "2026-11-30T12:39:22Z"
 }

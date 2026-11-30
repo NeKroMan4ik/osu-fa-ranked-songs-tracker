@@ -88,9 +88,13 @@
       "title": "Pratanallis feat. Meramipop - Last Letter",
       "preview": "https://assets.ppy.sh/artists/175/Casa Blanca/Pratanallis feat. Meramipop - Last Letter.mp3",
       "ranked_modes": [
-        "osu"
+        "osu",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "taiko": [
+          2625300
+        ],
         "osu": [
           2502489,
           2526414
@@ -168,6 +172,12 @@
       "beatmapset_ids_by_mode": {}
     },
     {
+      "title": "Pratanallis feat. KOKOMI - Reve d'ange",
+      "preview": "https://assets.ppy.sh/artists/175/Songs/Pratanallis_feat._KOKOMI_-_Reve_dange.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
       "title": "Pratanallis feat. Meramipop - Errand of the Angels",
       "preview": "https://assets.ppy.sh/artists/175/Angels of Barcarole/Pratanallis feat. Meramipop - Errand of the Angels.mp3",
       "ranked_modes": [],
@@ -180,5 +190,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:15:07Z"
+  "updated_at": "2026-11-30T12:38:31Z"
 }

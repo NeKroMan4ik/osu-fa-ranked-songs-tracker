@@ -6,9 +6,13 @@
       "title": "Chronoexplorers (feat. Finite Limit)",
       "preview": "https://assets.ppy.sh/artists/428/Songs/takehirotei - Chronoexplorers (feat. Finite Limit).mp3",
       "ranked_modes": [
-        "osu"
+        "osu",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "taiko": [
+          2533078
+        ],
         "osu": [
           2168355
         ]
@@ -139,5 +143,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:17:29Z"
+  "updated_at": "2026-11-30T12:40:53Z"
 }

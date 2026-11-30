@@ -58,9 +58,13 @@
       "title": "Nanatsu Hiiragisuikou (scenic mix)",
       "preview": "https://assets.ppy.sh/artists/253/Songs/A.SAKA - Nanatsu Hiiragisuikou (scenic mix).mp3",
       "ranked_modes": [
-        "mania"
+        "mania",
+        "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2616040
+        ],
         "mania": [
           2341138
         ]
@@ -185,5 +189,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:06:07Z"
+  "updated_at": "2026-11-30T12:29:25Z"
 }

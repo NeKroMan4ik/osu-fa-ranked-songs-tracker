@@ -65,6 +65,22 @@
       }
     },
     {
+      "title": "Home Sweet Home feat. KMNZ LIZ",
+      "preview": "https://assets.ppy.sh/artists/266/Neko Hacker/Neko Hacker - Home Sweet Home feat. KMNZ LIZ.mp3",
+      "ranked_modes": [
+        "mania",
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2398569
+        ],
+        "taiko": [
+          2398569
+        ]
+      }
+    },
+    {
       "title": "Kuishinbo Hacker feat. Kuishinbo Akachan",
       "preview": "https://assets.ppy.sh/artists/266/Neko Hacker/Neko Hacker - Kuishinbo Hacker feat. Kuishinbo Akachan.mp3",
       "ranked_modes": [
@@ -87,9 +103,13 @@
       "ranked_modes": [
         "fruits",
         "mania",
+        "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          1527070
+        ],
         "mania": [
           1765222,
           2399786
@@ -110,7 +130,8 @@
       ],
       "beatmapset_ids_by_mode": {
         "taiko": [
-          1644680
+          1644680,
+          1769571
         ]
       }
     },
@@ -161,12 +182,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Home Sweet Home feat. KMNZ LIZ",
-      "preview": "https://assets.ppy.sh/artists/266/Neko Hacker/Neko Hacker - Home Sweet Home feat. KMNZ LIZ.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Neko Hacker feat. Nanahira - Shuwa*Shuwa Parfait",
       "preview": "https://assets.ppy.sh/artists/266/Songs/Neko Hacker feat. Nanahira - ShuwaShuwa Parfait.mp3",
       "ranked_modes": [],
@@ -191,5 +206,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:14:03Z"
+  "updated_at": "2026-11-30T12:37:25Z"
 }

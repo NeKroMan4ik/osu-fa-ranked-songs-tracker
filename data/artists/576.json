@@ -1,0 +1,49 @@
+{
+  "id": 576,
+  "name": "dream1x",
+  "tracks": [
+    {
+      "title": "sacrifices",
+      "preview": "https://assets.ppy.sh/artists/576/sacrifices/dream1x - sacrifices.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2622196
+        ]
+      }
+    },
+    {
+      "title": "blue future",
+      "preview": "https://assets.ppy.sh/artists/576/blue future/dream1x - blue future.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "cold winter",
+      "preview": "https://assets.ppy.sh/artists/576/pot of gold %26 cold winter/dream1x - cold winter.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "dream1x, winegrrl - moodvoid",
+      "preview": "https://assets.ppy.sh/artists/576/moodvoid/dream1x%2C winegrrl - moodvoid.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "kippy x dream1x - in your arms",
+      "preview": "https://assets.ppy.sh/artists/576/in your arms/kippy x dream1x - in your arms.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "pot of gold",
+      "preview": "https://assets.ppy.sh/artists/576/pot of gold %26 cold winter/dream1x - pot of gold.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    }
+  ],
+  "updated_at": "2026-11-30T12:32:16Z"
+}

@@ -6,9 +6,17 @@
       "title": "Early Morning",
       "preview": "https://assets.ppy.sh/artists/520/Songs/tachibanaka - Early Morning.mp3",
       "ranked_modes": [
-        "mania"
+        "fruits",
+        "mania",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "fruits": [
+          2609756
+        ],
+        "taiko": [
+          2609756
+        ],
         "mania": [
           2534361
         ]
@@ -55,6 +63,18 @@
         ],
         "taiko": [
           2330830
+        ]
+      }
+    },
+    {
+      "title": "Soaring in the Sky",
+      "preview": "https://assets.ppy.sh/artists/520/Songs/tachibanaka - Soaring in the Sky.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2610969
         ]
       }
     },
@@ -137,12 +157,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Soaring in the Sky",
-      "preview": "https://assets.ppy.sh/artists/520/Songs/tachibanaka - Soaring in the Sky.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Spark",
       "preview": "https://assets.ppy.sh/artists/520/Songs/tachibanaka - Spark.mp3",
       "ranked_modes": [],
@@ -155,5 +169,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:17:26Z"
+  "updated_at": "2026-11-30T12:40:50Z"
 }

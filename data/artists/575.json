@@ -1,0 +1,125 @@
+{
+  "id": 575,
+  "name": "Cityyy",
+  "tracks": [
+    {
+      "title": "Blue Jewel",
+      "preview": "https://assets.ppy.sh/artists/575/Solitude/Cityyy - Blue Jewel.mp3",
+      "ranked_modes": [
+        "fruits"
+      ],
+      "beatmapset_ids_by_mode": {
+        "fruits": [
+          2472665
+        ]
+      }
+    },
+    {
+      "title": "Control 0",
+      "preview": "https://assets.ppy.sh/artists/575/Songs/Cityyy_-_Control_0.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2543510
+        ]
+      }
+    },
+    {
+      "title": "Running Man",
+      "preview": "https://assets.ppy.sh/artists/575/Running Man/Cityyy - Running Man.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2299790
+        ]
+      }
+    },
+    {
+      "title": "Unknown",
+      "preview": "https://assets.ppy.sh/artists/575/Songs/Cityyy_-_Unknown.mp3",
+      "ranked_modes": [
+        "mania",
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2553938
+        ],
+        "osu": [
+          2356147
+        ]
+      }
+    },
+    {
+      "title": "Vibrant Springs",
+      "preview": "https://assets.ppy.sh/artists/575/Vibrant Springs/Cityyy - Vibrant Springs.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2378237
+        ]
+      }
+    },
+    {
+      "title": "Angels Still Cry",
+      "preview": "https://assets.ppy.sh/artists/575/Solitude/Cityyy - Angels Still Cry.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Asphyxia",
+      "preview": "https://assets.ppy.sh/artists/575/Asphyxia/Cityyy - Asphyxia.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "explorations of short girls",
+      "preview": "https://assets.ppy.sh/artists/575/exploration of short girls/Cityyy - explorations of short girls.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Flux",
+      "preview": "https://assets.ppy.sh/artists/575/Flux/Cityyy - Flux.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Imperium",
+      "preview": "https://assets.ppy.sh/artists/575/Solitude/Cityyy - Imperium.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "New World",
+      "preview": "https://assets.ppy.sh/artists/575/Solitude/Cityyy_-_New_World.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Player One",
+      "preview": "https://assets.ppy.sh/artists/575/Songs/Cityyy_-_Player_One.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Pleading Piano",
+      "preview": "https://assets.ppy.sh/artists/575/Pleading Piano/Cityyy - Pleading Piano.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Supernova",
+      "preview": "https://assets.ppy.sh/artists/575/Supernova/Cityyy - Supernova.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    }
+  ],
+  "updated_at": "2026-11-30T12:31:31Z"
+}

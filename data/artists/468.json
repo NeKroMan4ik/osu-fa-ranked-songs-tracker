@@ -55,6 +55,18 @@
       }
     },
     {
+      "title": "Hanabi",
+      "preview": "https://assets.ppy.sh/artists/468/Dark Blossom/lexycat_-_Hanabi.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2407680
+        ]
+      }
+    },
+    {
       "title": "Angelstar",
       "preview": "https://assets.ppy.sh/artists/468/Dark Blossom/lexycat - Angelstar.mp3",
       "ranked_modes": [],
@@ -73,12 +85,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Hanabi",
-      "preview": "https://assets.ppy.sh/artists/468/Dark Blossom/lexycat_-_Hanabi.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "incision",
       "preview": "https://assets.ppy.sh/artists/468/crystal forest/lexycat - incision.mp3",
       "ranked_modes": [],
@@ -91,5 +97,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:12:25Z"
+  "updated_at": "2026-11-30T12:35:50Z"
 }

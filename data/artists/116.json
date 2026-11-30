@@ -94,14 +94,15 @@
         "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "mania": [
+          885596,
+          2612772
+        ],
         "osu": [
           2290019
         ],
         "fruits": [
           1471328
-        ],
-        "mania": [
-          885596
         ]
       }
     },
@@ -109,9 +110,13 @@
       "title": "Lime - Harmony",
       "preview": "https://assets.ppy.sh/artists/116/previews/3000.mp3",
       "ranked_modes": [
-        "fruits"
+        "fruits",
+        "mania"
       ],
       "beatmapset_ids_by_mode": {
+        "mania": [
+          2606133
+        ],
         "fruits": [
           1231601
         ]
@@ -214,6 +219,18 @@
       }
     },
     {
+      "title": "Lime - Stargazer",
+      "preview": "https://assets.ppy.sh/artists/116/previews/3005.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2621976
+        ]
+      }
+    },
+    {
       "title": "Lime - Tsukuyomi",
       "preview": "https://assets.ppy.sh/artists/116/previews/3006.mp3",
       "ranked_modes": [
@@ -230,13 +247,7 @@
       "preview": "https://assets.ppy.sh/artists/116/previews/2994.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "Lime - Stargazer",
-      "preview": "https://assets.ppy.sh/artists/116/previews/3005.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:12:32Z"
+  "updated_at": "2026-11-30T12:35:56Z"
 }

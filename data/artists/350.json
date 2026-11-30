@@ -19,6 +19,18 @@
       }
     },
     {
+      "title": "ddm",
+      "preview": "https://assets.ppy.sh/artists/350/Songs/Down - ddm.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2628564
+        ]
+      }
+    },
+    {
       "title": "Down",
       "preview": "https://assets.ppy.sh/artists/350/Songs/Down - Down.mp3",
       "ranked_modes": [
@@ -183,8 +195,8 @@
       }
     },
     {
-      "title": "ddm",
-      "preview": "https://assets.ppy.sh/artists/350/Songs/Down - ddm.mp3",
+      "title": "Chronoportation",
+      "preview": "https://assets.ppy.sh/artists/350/Songs/Down_-_Chronoportation.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     },
@@ -201,5 +213,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:08:51Z"
+  "updated_at": "2026-11-30T12:32:11Z"
 }

@@ -16,6 +16,18 @@
       }
     },
     {
+      "title": "Zomboy - Lights Out",
+      "preview": "https://assets.ppy.sh/artists/251/Songs/Zomboy - Lights Out.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2619433
+        ]
+      }
+    },
+    {
       "title": "Zomboy - Nuclear (Hands Up)",
       "preview": "https://assets.ppy.sh/artists/251/Songs/Zomboy - Nuclear (Hands Up).mp3",
       "ranked_modes": [
@@ -88,12 +100,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Zomboy - Lights Out",
-      "preview": "https://assets.ppy.sh/artists/251/Songs/Zomboy - Lights Out.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Zomboy - Mind Control",
       "preview": "https://assets.ppy.sh/artists/251/Songs/Zomboy - Mind Control.mp3",
       "ranked_modes": [],
@@ -112,5 +118,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:14:07Z"
+  "updated_at": "2026-11-30T12:37:30Z"
 }

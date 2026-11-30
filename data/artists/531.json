@@ -18,9 +18,13 @@
       "title": "To the B3AT!",
       "preview": "https://assets.ppy.sh/artists/531/Songs/Juztan - To the B3AT!.mp3",
       "ranked_modes": [
+        "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2451083
+        ],
         "taiko": [
           2524776
         ]
@@ -39,5 +43,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:11:17Z"
+  "updated_at": "2026-11-30T12:34:42Z"
 }

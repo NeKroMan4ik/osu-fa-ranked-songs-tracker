@@ -35,12 +35,13 @@
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "mania": [
+          2461518,
+          2614227
+        ],
         "osu": [
           2523946,
           2524252
-        ],
-        "mania": [
-          2461518
         ],
         "taiko": [
           2463180
@@ -108,5 +109,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:05:53Z"
+  "updated_at": "2026-11-30T12:29:11Z"
 }

@@ -34,11 +34,15 @@
       "title": "Lagomorphic",
       "preview": "https://assets.ppy.sh/artists/125/Songs/Erik McClure - Lagomorphic.mp3",
       "ranked_modes": [
+        "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
         "taiko": [
           338942
+        ],
+        "osu": [
+          74664
         ]
       }
     },
@@ -85,5 +89,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:09:19Z"
+  "updated_at": "2026-11-30T12:32:40Z"
 }

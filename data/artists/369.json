@@ -3,6 +3,18 @@
   "name": "kuro",
   "tracks": [
     {
+      "title": "Dear my memories.",
+      "preview": "https://assets.ppy.sh/artists/369/Songs/kuro_-_Dear_my_memories..mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2222536
+        ]
+      }
+    },
+    {
       "title": "Halv vs. kuro - Evreka",
       "preview": "https://assets.ppy.sh/artists/369/Evreka/Halv_vs._kuro_-_Evreka.mp3",
       "ranked_modes": [
@@ -32,11 +44,59 @@
       }
     },
     {
+      "title": "Judgement of \"Justitia\"",
+      "preview": "https://assets.ppy.sh/artists/369/Songs/kuro_-_Judgement_of_Justitia.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2432404
+        ]
+      }
+    },
+    {
+      "title": "Taikutsu to Shiawase to Toumei na Kokoro",
+      "preview": "https://assets.ppy.sh/artists/369/Songs/kuro_-_Taikutsu_to_Shiawase_to_Toumei_na_Kokoro.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2291928
+        ]
+      }
+    },
+    {
+      "title": "BEYOND THE GRAVITY",
+      "preview": "https://assets.ppy.sh/artists/369/Songs/kuro_-_BEYOND_THE_GRAVITY.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Connection destination: Utopia",
+      "preview": "https://assets.ppy.sh/artists/369/Songs/kuro_-_Connection_destination_Utopia.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "fallout",
+      "preview": "https://assets.ppy.sh/artists/369/Songs/kuro_-_fallout.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
       "title": "rN[DysphoriA] - Message From the Dystopia: Dear UtopiA",
       "preview": "https://assets.ppy.sh/artists/369/Songs/rN%5BDysphoriA%5D - Message From the Dystopia Dear UtopiA.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Suisou ni Shizumu Machi",
+      "preview": "https://assets.ppy.sh/artists/369/Songs/kuro_-_Suisou_ni_Shizumu_Machi.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:12:06Z"
+  "updated_at": "2026-11-30T12:35:30Z"
 }

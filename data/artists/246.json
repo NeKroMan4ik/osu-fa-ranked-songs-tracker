@@ -7,9 +7,13 @@
       "preview": "https://assets.ppy.sh/artists/246/My Future%2C Your Memory/EmoCosine_-_Black_sour_Ruby.mp3",
       "ranked_modes": [
         "mania",
+        "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2604255
+        ],
         "mania": [
           2019474
         ],
@@ -135,6 +139,18 @@
       }
     },
     {
+      "title": "Pixel Heart",
+      "preview": "https://assets.ppy.sh/artists/246/Love Kills U EP/EmoCosine - Pixel Heart.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2602963
+        ]
+      }
+    },
+    {
       "title": "Dream with Me",
       "preview": "https://assets.ppy.sh/artists/246/Love Kills U EP/EmoCosine - Dream with Me.mp3",
       "ranked_modes": [],
@@ -155,12 +171,6 @@
     {
       "title": "Pastel Kokoro",
       "preview": "https://assets.ppy.sh/artists/246/Shake The Future! EP/EmoCosine - Pastel Kokoro.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "Pixel Heart",
-      "preview": "https://assets.ppy.sh/artists/246/Love Kills U EP/EmoCosine - Pixel Heart.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     },
@@ -195,5 +205,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:09:10Z"
+  "updated_at": "2026-11-30T12:32:31Z"
 }

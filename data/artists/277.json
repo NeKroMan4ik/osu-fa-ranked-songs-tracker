@@ -44,9 +44,13 @@
       "preview": "https://assets.ppy.sh/artists/277/Sports/Beach_Bunny_-_Sports.mp3",
       "ranked_modes": [
         "fruits",
+        "mania",
         "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "mania": [
+          2602154
+        ],
         "osu": [
           2532517
         ],
@@ -68,5 +72,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:07:23Z"
+  "updated_at": "2026-11-30T12:30:41Z"
 }

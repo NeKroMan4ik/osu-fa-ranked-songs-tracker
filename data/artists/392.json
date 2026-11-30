@@ -62,9 +62,13 @@
       "title": "Radium",
       "preview": "https://assets.ppy.sh/artists/392/Songs/Sydosys_-_Radium.mp3",
       "ranked_modes": [
-        "mania"
+        "mania",
+        "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2585628
+        ],
         "mania": [
           2583923
         ]
@@ -159,5 +163,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:17:16Z"
+  "updated_at": "2026-11-30T12:40:40Z"
 }

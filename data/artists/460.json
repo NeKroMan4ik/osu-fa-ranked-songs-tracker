@@ -99,11 +99,23 @@
       "beatmapset_ids_by_mode": {}
     },
     {
+      "title": "Thalassogen",
+      "preview": "https://assets.ppy.sh/artists/460/Songs/WEARY_-_Thalassogen.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
       "title": "WEARY x IlluminatedGalaxy - Compassvale",
       "preview": "https://assets.ppy.sh/artists/460/Compassvale/WEARY x IlluminatedGalaxy - Compassvale.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "WEARY, Stantz - Ethereal",
+      "preview": "https://assets.ppy.sh/artists/460/Smol Cup/WEARY%2C Stantz - Ethereal.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:18:40Z"
+  "updated_at": "2026-11-30T12:42:03Z"
 }

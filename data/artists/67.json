@@ -6,9 +6,13 @@
       "title": "2punk2suck",
       "preview": "https://assets.ppy.sh/artists/67/previews/1874.mp3",
       "ranked_modes": [
+        "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2359377
+        ],
         "taiko": [
           1112677,
           2029654
@@ -222,5 +226,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:11:55Z"
+  "updated_at": "2026-11-30T12:35:19Z"
 }

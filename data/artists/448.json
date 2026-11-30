@@ -85,6 +85,18 @@
       }
     },
     {
+      "title": "SIGMA",
+      "preview": "https://assets.ppy.sh/artists/448/Songs/Kry.exe - SIGMA.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2602858
+        ]
+      }
+    },
+    {
       "title": "GEOLOGICAL//IRRESOLUTION",
       "preview": "https://assets.ppy.sh/artists/448/Songs/Kry.exe_-_GEOLOGICALIRRESOLUTION.mp3",
       "ranked_modes": [],
@@ -119,13 +131,7 @@
       "preview": "https://assets.ppy.sh/artists/448/Songs/Kry.exe_-_Rift_Walker.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "SIGMA",
-      "preview": "https://assets.ppy.sh/artists/448/Songs/Kry.exe - SIGMA.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:12:03Z"
+  "updated_at": "2026-11-30T12:35:27Z"
 }

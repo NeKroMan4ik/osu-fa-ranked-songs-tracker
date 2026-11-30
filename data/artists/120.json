@@ -110,6 +110,30 @@
       }
     },
     {
+      "title": "Latter Letter",
+      "preview": "https://assets.ppy.sh/artists/120/Your Pianist/MuryokuP - Latter Letter.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2304707
+        ]
+      }
+    },
+    {
+      "title": "Mephisto",
+      "preview": "https://assets.ppy.sh/artists/120/Eschatology/MuryokuP - Mephisto.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2602772
+        ]
+      }
+    },
+    {
       "title": "Overture",
       "preview": "https://assets.ppy.sh/artists/120/Your Pianist/MuryokuP - Overture.mp3",
       "ranked_modes": [
@@ -205,20 +229,8 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Latter Letter",
-      "preview": "https://assets.ppy.sh/artists/120/Your Pianist/MuryokuP - Latter Letter.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Live-Right",
       "preview": "https://assets.ppy.sh/artists/120/Unfinished Eden/MuryokuP - Live-Right.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "Mephisto",
-      "preview": "https://assets.ppy.sh/artists/120/Eschatology/MuryokuP - Mephisto.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     },
@@ -241,5 +253,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:13:40Z"
+  "updated_at": "2026-11-30T12:37:03Z"
 }

@@ -1,0 +1,79 @@
+{
+  "id": 574,
+  "name": "Persefone",
+  "tracks": [
+    {
+      "title": "Spiritual Migration",
+      "preview": "https://assets.ppy.sh/artists/574/Spiritual Migration/Persefone - Spiritual Migration.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          935589
+        ]
+      }
+    },
+    {
+      "title": "The Majestic of Gaia",
+      "preview": "https://assets.ppy.sh/artists/574/Spiritual Migration/Persefone - The Majestic of Gaia.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          1792411
+        ]
+      }
+    },
+    {
+      "title": "Consciousness (pt. 1), Sitting in silence",
+      "preview": "https://assets.ppy.sh/artists/574/Spiritual Migration/Persefone - Consciousness (pt. 1)%2C Sitting in silence.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Consciousness (pt. 2), A Path to Enlightenment",
+      "preview": "https://assets.ppy.sh/artists/574/Spiritual Migration/Persefone - Consciousness (pt. 2)%2C A Path to Enlightenment.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Inner Fullness",
+      "preview": "https://assets.ppy.sh/artists/574/Spiritual Migration/Persefone - Inner Fullness.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Mind as Universe",
+      "preview": "https://assets.ppy.sh/artists/574/Spiritual Migration/Persefone - Mind as Universe.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Returning to the Source",
+      "preview": "https://assets.ppy.sh/artists/574/Spiritual Migration/Persefone - Returning to the Source.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "The Great Reality",
+      "preview": "https://assets.ppy.sh/artists/574/Spiritual Migration/Persefone - The Great Reality.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Upward Explosion",
+      "preview": "https://assets.ppy.sh/artists/574/Spiritual Migration/Persefone - Upward Explosion.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Zazen Meditation",
+      "preview": "https://assets.ppy.sh/artists/574/Spiritual Migration/Persefone - Zazen Meditation.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    }
+  ],
+  "updated_at": "2026-11-30T12:38:21Z"
+}

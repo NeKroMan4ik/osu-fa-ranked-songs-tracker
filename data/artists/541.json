@@ -3,6 +3,18 @@
   "name": "Pashtetue",
   "tracks": [
     {
+      "title": "I Hate Sun",
+      "preview": "https://assets.ppy.sh/artists/541/Death Aug 31/Pashtetue - I Hate Sun.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2582468
+        ]
+      }
+    },
+    {
       "title": "Run",
       "preview": "https://assets.ppy.sh/artists/541/Death Aug 31/Pashtetue - Run.mp3",
       "ranked_modes": [
@@ -51,12 +63,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "I Hate Sun",
-      "preview": "https://assets.ppy.sh/artists/541/Death Aug 31/Pashtetue - I Hate Sun.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Train",
       "preview": "https://assets.ppy.sh/artists/541/Death Aug 31/Pashtetue - Train.mp3",
       "ranked_modes": [],
@@ -69,5 +75,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:14:53Z"
+  "updated_at": "2026-11-30T12:38:15Z"
 }

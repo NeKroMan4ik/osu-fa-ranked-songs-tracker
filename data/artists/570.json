@@ -1,0 +1,145 @@
+{
+  "id": 570,
+  "name": "Nyxtoria",
+  "tracks": [
+    {
+      "title": "Pinku Rimu feat. Nyxtoria - Pink Dreamy",
+      "preview": "https://assets.ppy.sh/artists/570/Songs/Pinku_Rimu_feat._Nyxtoria_-_Pink_Dreamy.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2586784
+        ]
+      }
+    },
+    {
+      "title": "Raphiiel - NIGHTBLAZE",
+      "preview": "https://assets.ppy.sh/artists/570/BASSTARD!!!/Raphiiel - NIGHTBLAZE.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2461814
+        ]
+      }
+    },
+    {
+      "title": "Aegys - SWINDLER",
+      "preview": "https://assets.ppy.sh/artists/570/BASSTARD!!!/Aegys - SWINDLER.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Airi Cordelia, Nyxtoria - Bebas!",
+      "preview": "https://assets.ppy.sh/artists/570/Bebas!/Airi Cordelia%2C Nyxtoria - Bebas!.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "code:rave, Cosmowave; - B4SST4RD!!!",
+      "preview": "https://assets.ppy.sh/artists/570/BASSTARD!!!/coderave%2C Cosmowave%3B - B4SST4RD!!!.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Drive Away from My Feeling (feat. Kuro Sakura)",
+      "preview": "https://assets.ppy.sh/artists/570/Drive Away from My Feeling/Nyxtoria - Drive Away from My Feeling (feat. Kuro Sakura).mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "eeyrith. & Autodepth - perfect lies",
+      "preview": "https://assets.ppy.sh/artists/570/BASSTARD!!!/eeyrith. %26 Autodepth - perfect lies.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "EONI - ALTEREGO",
+      "preview": "https://assets.ppy.sh/artists/570/BASSTARD!!!/EONI - ALTEREGO.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "fahr - lacrimae",
+      "preview": "https://assets.ppy.sh/artists/570/BASSTARD!!!/fahr - lacrimae.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "ferumi, Distwave - TURN UP!",
+      "preview": "https://assets.ppy.sh/artists/570/BASSTARD!!!/ferumi%2C Distwave - TURN UP!.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Fiona Clearesta, Nyxtoria - Ankokugai no Kioku ~Fated Rendezvous~",
+      "preview": "https://assets.ppy.sh/artists/570/Fated Rendezvous/Fiona Clearesta%2C Nyxtoria - Ankokugai no Kioku %7EFated Rendezvous%7E.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Kaiun Musou (feat. Uta.)",
+      "preview": "https://assets.ppy.sh/artists/570/Kaiun Musou/Nyxtoria - Kaiun Musou (feat. Uta.).mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "kirohta - miserable moment bruh",
+      "preview": "https://assets.ppy.sh/artists/570/BASSTARD!!!/kirohta - miserable moment bruh.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Kuukyo - LOVESICK",
+      "preview": "https://assets.ppy.sh/artists/570/BASSTARD!!!/Kuukyo - LOVESICK.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "morethanahalf - STAGNANCY",
+      "preview": "https://assets.ppy.sh/artists/570/BASSTARD!!!/morethanahalf - STAGNANCY.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "PRMGH - DONT SAY!",
+      "preview": "https://assets.ppy.sh/artists/570/BASSTARD!!!/PRMGH - DONT SAY!.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Raphiiel & Zevid - Artificial Rebellion (Tenshi)",
+      "preview": "https://assets.ppy.sh/artists/570/BASSTARD!!!/Raphiiel %26 Zevid - Artificial Rebellion (Tenshi).mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "SoRumi' - TECH-DOCK",
+      "preview": "https://assets.ppy.sh/artists/570/BASSTARD!!!/SoRumi%27 - TECH-DOCK.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "TAKUMi, jeany - cant get enough",
+      "preview": "https://assets.ppy.sh/artists/570/BASSTARD!!!/TAKUMi%2C jeany - cant get enough.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Tomatow - let me hear that",
+      "preview": "https://assets.ppy.sh/artists/570/BASSTARD!!!/Tomatow - let me hear that.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Yutsuri & Diat - ACE-BASS",
+      "preview": "https://assets.ppy.sh/artists/570/BASSTARD!!!/Yutsuri %26 Diat - ACE-BASS.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    }
+  ],
+  "updated_at": "2026-11-30T12:37:49Z"
+}

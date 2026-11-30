@@ -121,9 +121,13 @@
       "title": "Do I Smile?",
       "preview": "https://assets.ppy.sh/artists/396/Songs/t%2Bpazolite - Do I Smile.mp3",
       "ranked_modes": [
-        "fruits"
+        "fruits",
+        "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2118092
+        ],
         "fruits": [
           2530999
         ]
@@ -536,10 +540,14 @@
       "title": "t+pazolite feat. Rizna - Distorted Lovesong (Full Ver.)",
       "preview": "https://assets.ppy.sh/artists/396/songs for X Girlz/tpazolite_feat._Rizna_-_Distorted_Lovesong_Full_Ver..mp3",
       "ranked_modes": [
+        "fruits",
         "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "fruits": [
+          2387765
+        ],
         "taiko": [
           2493886
         ],
@@ -700,5 +708,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:17:24Z"
+  "updated_at": "2026-11-30T12:40:49Z"
 }

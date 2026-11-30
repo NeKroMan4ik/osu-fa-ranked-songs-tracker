@@ -1,0 +1,61 @@
+{
+  "id": 572,
+  "name": "Sev",
+  "tracks": [
+    {
+      "title": "Cosmic Dewdrops",
+      "preview": "https://assets.ppy.sh/artists/572/Songs/Sev - Cosmic Dewdrops.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2487656
+        ]
+      }
+    },
+    {
+      "title": "datamosh",
+      "preview": "https://assets.ppy.sh/artists/572/Songs/Sev - datamosh.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Evolution",
+      "preview": "https://assets.ppy.sh/artists/572/Songs/Sev - Evolution.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Hyper",
+      "preview": "https://assets.ppy.sh/artists/572/Songs/Sev - Hyper.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "HYPERDIMENSIONAL",
+      "preview": "https://assets.ppy.sh/artists/572/Songs/Sev - HYPERDIMENSIONAL.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "im gonna name it uhhh",
+      "preview": "https://assets.ppy.sh/artists/572/Songs/Sev - im gonna name it uhhh.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Permafrost",
+      "preview": "https://assets.ppy.sh/artists/572/Songs/Sev - Permafrost.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Problem Child",
+      "preview": "https://assets.ppy.sh/artists/572/Songs/Sev - Problem Child.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    }
+  ],
+  "updated_at": "2026-11-30T12:39:48Z"
+}

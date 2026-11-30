@@ -95,9 +95,13 @@
       "title": "ELFENSJoN - ERISAPFEL",
       "preview": "https://assets.ppy.sh/artists/69/STYX/ELFENSJoN - ERISAPFEL.mp3",
       "ranked_modes": [
-        "osu"
+        "osu",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "taiko": [
+          2628760
+        ],
         "osu": [
           1747080
         ]
@@ -138,6 +142,7 @@
       "beatmapset_ids_by_mode": {
         "osu": [
           2468665,
+          2551985,
           2578111
         ],
         "fruits": [
@@ -207,6 +212,18 @@
       "beatmapset_ids_by_mode": {
         "osu": [
           2116675
+        ]
+      }
+    },
+    {
+      "title": "ELFENSJoN - Houmuru Kagerou",
+      "preview": "https://assets.ppy.sh/artists/69/ZENITH/ELFENSJoN - Houmuru Kagerou.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2531128
         ]
       }
     },
@@ -435,12 +452,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "ELFENSJoN - Houmuru Kagerou",
-      "preview": "https://assets.ppy.sh/artists/69/ZENITH/ELFENSJoN - Houmuru Kagerou.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "ELFENSJoN - HRAFNTINNA",
       "preview": "https://assets.ppy.sh/artists/69/EPHEMERA/ELFENSJoN - HRAFNTINNA.mp3",
       "ranked_modes": [],
@@ -531,5 +542,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:09:05Z"
+  "updated_at": "2026-11-30T12:32:26Z"
 }

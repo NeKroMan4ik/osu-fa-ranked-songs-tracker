@@ -293,9 +293,13 @@
       "title": "ULT!MATE END",
       "preview": "https://assets.ppy.sh/artists/150/Songs/BlackY - ULT!MATE END.mp3",
       "ranked_modes": [
-        "fruits"
+        "fruits",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "taiko": [
+          2502057
+        ],
         "fruits": [
           1618360
         ]
@@ -830,5 +834,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:07:33Z"
+  "updated_at": "2026-11-30T12:30:51Z"
 }

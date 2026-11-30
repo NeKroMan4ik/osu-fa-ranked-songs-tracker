@@ -30,14 +30,18 @@
       "title": "ultra-kawaii-pic.png",
       "preview": "https://assets.ppy.sh/artists/545/Songs/Dazzling - ultra-kawaii-pic.png.mp3",
       "ranked_modes": [
-        "osu"
+        "osu",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "taiko": [
+          2575043
+        ],
         "osu": [
           2468185
         ]
       }
     }
   ],
-  "updated_at": "2026-09-20T21:08:34Z"
+  "updated_at": "2026-11-30T12:31:54Z"
 }

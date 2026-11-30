@@ -83,11 +83,13 @@
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
-        "fruits": [
-          2164820
-        ],
         "taiko": [
+          1003938,
           1004571
+        ],
+        "fruits": [
+          1003938,
+          2164820
         ],
         "mania": [
           555076
@@ -137,5 +139,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-09-20T21:08:58Z"
+  "updated_at": "2026-11-30T12:32:19Z"
 }
