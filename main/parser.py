@@ -2,25 +2,15 @@ from __future__ import annotations
 
 import json
 import time
-import requests
+from curl_cffi import requests
 from bs4 import BeautifulSoup
 
 from config import BASE_URL, SCRAPE_DELAY
 
-_USER_AGENT = (
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-    "AppleWebKit/537.36 (KHTML, like Gecko) "
-    "Chrome/124.0.0.0 Safari/537.36"
-)
-
-
 class HtmlClient:
     def __init__(self) -> None:
-        self._session = requests.Session()
-        self._session.headers.update({
-            "Accept": "text/html,application/json",
-            "User-Agent": _USER_AGENT,
-        })
+        self._session = requests.Session(impersonate="chrome")
+        self._session.headers.update({"Accept": "text/html,application/json"})
 
     def _get_html(self, path: str) -> BeautifulSoup:
         resp = self._session.get(f"{BASE_URL}{path}", timeout=15)
