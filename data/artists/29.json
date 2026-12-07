@@ -96,6 +96,18 @@
       }
     },
     {
+      "title": "Jalaana (osu! ver.)",
+      "preview": "https://assets.ppy.sh/artists/29/Songs/Culprate_-_Jalaana_osu_ver..mp3",
+      "ranked_modes": [
+        "fruits"
+      ],
+      "beatmapset_ids_by_mode": {
+        "fruits": [
+          2398911
+        ]
+      }
+    },
+    {
       "title": "Junglist Acid (osu! Edit)",
       "preview": "https://assets.ppy.sh/artists/29/Songs/Culprate_-_Junglist_Acid_osu_Edit.mp3",
       "ranked_modes": [
@@ -172,12 +184,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Jalaana (osu! ver.)",
-      "preview": "https://assets.ppy.sh/artists/29/Songs/Culprate_-_Jalaana_osu_ver..mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Lightfold",
       "preview": "https://assets.ppy.sh/artists/29/Songs/Culprate_-_Lightfold.mp3",
       "ranked_modes": [],
@@ -190,5 +196,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-11-30T12:31:41Z"
+  "updated_at": "2026-12-07T01:02:15Z"
 }

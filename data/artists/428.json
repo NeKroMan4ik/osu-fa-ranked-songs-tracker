@@ -19,6 +19,18 @@
       }
     },
     {
+      "title": "HowToPlayLN - Normal Distribution (takehirotei \"t-distribution\" remix)",
+      "preview": "https://assets.ppy.sh/artists/428/Songs/HowToPlayLN - Normal Distribution (takehirotei t-distribution remix).mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2659303
+        ]
+      }
+    },
+    {
       "title": "Quad Erat Demonstrandum",
       "preview": "https://assets.ppy.sh/artists/428/Songs/takehirotei - Quad Erat Demonstrandum.mp3",
       "ranked_modes": [
@@ -125,12 +137,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "HowToPlayLN - Normal Distribution (takehirotei \"t-distribution\" remix)",
-      "preview": "https://assets.ppy.sh/artists/428/Songs/HowToPlayLN - Normal Distribution (takehirotei t-distribution remix).mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Kuba Oms - My Love (takehirotei remix)",
       "preview": "https://assets.ppy.sh/artists/428/Songs/Kuba Oms - My Love (takehirotei remix).mp3",
       "ranked_modes": [],
@@ -143,5 +149,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-11-30T12:40:53Z"
+  "updated_at": "2026-12-07T01:11:23Z"
 }

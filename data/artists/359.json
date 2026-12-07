@@ -212,6 +212,18 @@
       }
     },
     {
+      "title": "magic stone \"Iristia\"",
+      "preview": "https://assets.ppy.sh/artists/359/Midnight Sacrifice/cygnus - magic stone Iristia.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2600633
+        ]
+      }
+    },
+    {
       "title": "Magnificence",
       "preview": "https://assets.ppy.sh/artists/359/Mugen/cygnus - Magnificence.mp3",
       "ranked_modes": [
@@ -684,12 +696,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "magic stone \"Iristia\"",
-      "preview": "https://assets.ppy.sh/artists/359/Midnight Sacrifice/cygnus - magic stone Iristia.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Magnetic Eye",
       "preview": "https://assets.ppy.sh/artists/359/Sorrow Mania/cygnus - Magnetic Eye.mp3",
       "ranked_modes": [],
@@ -936,5 +942,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-11-30T12:31:44Z"
+  "updated_at": "2026-12-07T01:02:19Z"
 }

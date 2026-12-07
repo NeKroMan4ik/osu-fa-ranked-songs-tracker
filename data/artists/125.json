@@ -6,9 +6,13 @@
       "title": "DioSynth",
       "preview": "https://assets.ppy.sh/artists/125/Aurora Theory/Erik McClure - DioSynth.mp3",
       "ranked_modes": [
+        "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2598247
+        ],
         "taiko": [
           615009
         ]
@@ -89,5 +93,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-11-30T12:32:40Z"
+  "updated_at": "2026-12-07T01:03:14Z"
 }

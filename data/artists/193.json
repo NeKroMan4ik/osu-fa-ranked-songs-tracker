@@ -10,11 +10,12 @@
         "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          1563083,
+          2592002
+        ],
         "mania": [
           2174621
-        ],
-        "osu": [
-          1563083
         ]
       }
     },
@@ -152,5 +153,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-11-30T12:41:00Z"
+  "updated_at": "2026-12-07T01:11:30Z"
 }

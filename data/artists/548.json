@@ -22,6 +22,7 @@
       ],
       "beatmapset_ids_by_mode": {
         "osu": [
+          2581219,
           2598741
         ]
       }
@@ -30,9 +31,14 @@
       "title": "Eleven Stud",
       "preview": "https://assets.ppy.sh/artists/548/Songs/Adust Rain - Eleven Stud.mp3",
       "ranked_modes": [
-        "mania"
+        "mania",
+        "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2284459,
+          2645192
+        ],
         "mania": [
           2025551
         ]
@@ -171,5 +177,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-11-30T12:29:34Z"
+  "updated_at": "2026-12-07T01:00:09Z"
 }

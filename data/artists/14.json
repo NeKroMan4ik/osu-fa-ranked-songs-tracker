@@ -72,6 +72,18 @@
       }
     },
     {
+      "title": "Daishibyo set 00 ~ Yoku Fukaki Reikon",
+      "preview": "https://assets.ppy.sh/artists/14/previews/1374.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2612199
+        ]
+      }
+    },
+    {
       "title": "Daishibyo set 07 ~ Desire Drive",
       "preview": "https://assets.ppy.sh/artists/14/previews/1381.mp3",
       "ranked_modes": [
@@ -699,12 +711,6 @@
     {
       "title": "Chireiden set 16 ~ Energy Reimei",
       "preview": "https://assets.ppy.sh/artists/14/previews/1373.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "Daishibyo set 00 ~ Yoku Fukaki Reikon",
-      "preview": "https://assets.ppy.sh/artists/14/previews/1374.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     },
@@ -1381,5 +1387,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-11-30T12:38:59Z"
+  "updated_at": "2026-12-07T01:09:31Z"
 }

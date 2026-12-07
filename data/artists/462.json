@@ -55,6 +55,18 @@
       }
     },
     {
+      "title": "aidolon - Origins",
+      "preview": "https://assets.ppy.sh/artists/462/Newcomers World Cup 2026/aidolon - Origins.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2605535
+        ]
+      }
+    },
+    {
       "title": "aidolon - Replay",
       "preview": "https://assets.ppy.sh/artists/462/Locus 2025/aidolon - Replay.mp3",
       "ranked_modes": [
@@ -1095,12 +1107,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "aidolon - Origins",
-      "preview": "https://assets.ppy.sh/artists/462/Newcomers World Cup 2026/aidolon - Origins.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "airlemoneX - lanthanide",
       "preview": "https://assets.ppy.sh/artists/462/Resurrection Cup 2025/airlemoneX - lanthanide.mp3",
       "ranked_modes": [],
@@ -1367,12 +1373,6 @@
     {
       "title": "Febbs! \\\\ Ishiya Mae & Fellicia Mae - Ultravyolette (osu! Edit)",
       "preview": "https://assets.ppy.sh/artists/462/6 Digit World Cup/Febbs_Ishiya_Mae__Fellicia_Mae_-_Ultravyolette_osu_Edit.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "flures - ale kzethmya (OTR Ver.)",
-      "preview": "https://assets.ppy.sh/artists/462/osu!t%C3%BCrkiye Open 2025/flures_-_ale_kzethmya_OTR_Ver..mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     },
@@ -2025,6 +2025,12 @@
       "beatmapset_ids_by_mode": {}
     },
     {
+      "title": "XenjeS - REQUiEM AETERNAM CAELESTiUM",
+      "preview": "https://assets.ppy.sh/artists/462/81 Sancak Kupasi/XenjeS - REQUiEM AETERNAM CAELESTiUM.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
       "title": "XenjeS - Temple of Technology",
       "preview": "https://assets.ppy.sh/artists/462/Resurrection Cup 2025/XenjeS - Temple of Technology.mp3",
       "ranked_modes": [],
@@ -2061,5 +2067,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-11-30T12:38:03Z"
+  "updated_at": "2026-12-07T01:08:35Z"
 }

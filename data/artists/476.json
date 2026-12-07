@@ -37,13 +37,26 @@
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
-        "taiko": [
-          2589368
-        ],
         "mania": [
           2424891,
           2433249,
-          2523349
+          2523349,
+          2525301
+        ],
+        "taiko": [
+          2589368
+        ]
+      }
+    },
+    {
+      "title": "Meteoric Impact",
+      "preview": "https://assets.ppy.sh/artists/476/Estera Starlite/Kyutatsuki - Meteoric Impact.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2606768
         ]
       }
     },
@@ -59,13 +72,7 @@
           2532856
         ]
       }
-    },
-    {
-      "title": "Meteoric Impact",
-      "preview": "https://assets.ppy.sh/artists/476/Estera Starlite/Kyutatsuki - Meteoric Impact.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-11-30T12:35:34Z"
+  "updated_at": "2026-12-07T01:06:06Z"
 }

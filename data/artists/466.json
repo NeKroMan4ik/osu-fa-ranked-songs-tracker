@@ -30,9 +30,13 @@
       "title": "Excelsia",
       "preview": "https://assets.ppy.sh/artists/466/Excelsia/ak%2Bq - Excelsia.mp3",
       "ranked_modes": [
-        "osu"
+        "osu",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "taiko": [
+          2589152
+        ],
         "osu": [
           694200,
           2347913
@@ -113,5 +117,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-11-30T12:29:47Z"
+  "updated_at": "2026-12-07T01:00:21Z"
 }

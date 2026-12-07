@@ -51,6 +51,18 @@
       }
     },
     {
+      "title": "Twisted Reality",
+      "preview": "https://assets.ppy.sh/artists/429/Songs/Rose Quartz - Twisted Reality.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2647560
+        ]
+      }
+    },
+    {
       "title": "CHAOS; [Deconstruction]",
       "preview": "https://assets.ppy.sh/artists/429/Songs/Rose Quartz - CHAOS%27 %5BDeconstruction%5D.mp3",
       "ranked_modes": [],
@@ -73,13 +85,7 @@
       "preview": "https://assets.ppy.sh/artists/429/Songs/Rose Quartz - luminance of the sky.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "Twisted Reality",
-      "preview": "https://assets.ppy.sh/artists/429/Songs/Rose Quartz - Twisted Reality.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-11-30T12:39:19Z"
+  "updated_at": "2026-12-07T01:09:50Z"
 }

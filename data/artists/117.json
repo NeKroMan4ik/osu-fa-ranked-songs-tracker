@@ -43,6 +43,18 @@
       }
     },
     {
+      "title": "Squall",
+      "preview": "https://assets.ppy.sh/artists/117/Trigger/I_love_you_Orchestra_-_Squall.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2406495
+        ]
+      }
+    },
+    {
       "title": "Eat The Bitch",
       "preview": "https://assets.ppy.sh/artists/117/Trigger/I_love_you_Orchestra_-_Eat_The_Bitch.mp3",
       "ranked_modes": [],
@@ -67,17 +79,11 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Squall",
-      "preview": "https://assets.ppy.sh/artists/117/Trigger/I_love_you_Orchestra_-_Squall.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Tension -Trigger ver.-",
       "preview": "https://assets.ppy.sh/artists/117/Trigger/I_love_you_Orchestra_-_Tension_-Trigger_ver.-.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-11-30T12:34:05Z"
+  "updated_at": "2026-12-07T01:04:38Z"
 }

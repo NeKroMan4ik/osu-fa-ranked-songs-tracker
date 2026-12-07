@@ -163,9 +163,13 @@
       "title": "The 7 Seas",
       "preview": "https://assets.ppy.sh/artists/60/previews/1719.mp3",
       "ranked_modes": [
+        "mania",
         "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "mania": [
+          2607090
+        ],
         "osu": [
           1833543
         ]
@@ -380,5 +384,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-11-30T12:32:50Z"
+  "updated_at": "2026-12-07T01:03:24Z"
 }

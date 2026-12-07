@@ -20,9 +20,13 @@
       "title": "BRING+EYES=DEATH+INVITE",
       "preview": "https://assets.ppy.sh/artists/35/previews/862.mp3",
       "ranked_modes": [
+        "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2538056
+        ],
         "taiko": [
           1132374
         ]
@@ -401,5 +405,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-11-30T12:34:14Z"
+  "updated_at": "2026-12-07T01:04:47Z"
 }

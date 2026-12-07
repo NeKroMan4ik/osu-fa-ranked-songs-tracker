@@ -3,6 +3,18 @@
   "name": "Frypt",
   "tracks": [
     {
+      "title": "FILTER FOCUS",
+      "preview": "https://assets.ppy.sh/artists/582/Relics/Frypt_-_FILTER_FOCUS.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2600632
+        ]
+      }
+    },
+    {
       "title": "Agony",
       "preview": "https://assets.ppy.sh/artists/582/Agony %26 The Angels Deterioration/Frypt - Agony.mp3",
       "ranked_modes": [],
@@ -27,12 +39,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "FILTER FOCUS",
-      "preview": "https://assets.ppy.sh/artists/582/Relics/Frypt_-_FILTER_FOCUS.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Moonlight Caustic",
       "preview": "https://assets.ppy.sh/artists/582/Relics/Frypt - Moonlight Caustic.mp3",
       "ranked_modes": [],
@@ -45,5 +51,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-11-30T12:33:09Z"
+  "updated_at": "2026-12-07T01:03:43Z"
 }

@@ -27,12 +27,28 @@
       }
     },
     {
+      "title": "imperfect person",
+      "preview": "https://assets.ppy.sh/artists/505/Songs/mimizu - imperfect person.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2602898
+        ]
+      }
+    },
+    {
       "title": "Tatakina",
       "preview": "https://assets.ppy.sh/artists/505/Songs/mimizu - Tatakina.mp3",
       "ranked_modes": [
+        "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2605758
+        ],
         "taiko": [
           2448776
         ]
@@ -43,13 +59,7 @@
       "preview": "https://assets.ppy.sh/artists/505/Songs/mimizu - feel empty!.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "imperfect person",
-      "preview": "https://assets.ppy.sh/artists/505/Songs/mimizu - imperfect person.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-11-30T12:36:48Z"
+  "updated_at": "2026-12-07T01:07:20Z"
 }

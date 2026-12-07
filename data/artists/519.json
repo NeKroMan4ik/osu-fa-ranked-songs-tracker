@@ -56,9 +56,15 @@
     {
       "title": "Wonder, and",
       "preview": "https://assets.ppy.sh/artists/519/Wonder%2C and/ePiaeon - Wonder%2C and.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2630886
+        ]
+      }
     }
   ],
-  "updated_at": "2026-11-30T12:32:37Z"
+  "updated_at": "2026-12-07T01:03:12Z"
 }

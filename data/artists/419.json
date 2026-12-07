@@ -6,9 +6,13 @@
       "title": "i can't run anymore",
       "preview": "https://assets.ppy.sh/artists/419/for you/633397 - i can_t run anymore.mp3",
       "ranked_modes": [
+        "fruits",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "fruits": [
+          2599166
+        ],
         "taiko": [
           2134503
         ]
@@ -158,5 +162,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-11-30T12:29:17Z"
+  "updated_at": "2026-12-07T00:59:52Z"
 }

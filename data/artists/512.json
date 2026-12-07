@@ -6,9 +6,13 @@
       "title": "Futurecore 0331",
       "preview": "https://assets.ppy.sh/artists/512/Futurecore 0331/WhiteSakata - Futurecore 0331.mp3",
       "ranked_modes": [
+        "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2588874
+        ],
         "taiko": [
           2499746
         ]
@@ -57,5 +61,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-11-30T12:42:06Z"
+  "updated_at": "2026-12-07T01:12:36Z"
 }

@@ -104,9 +104,13 @@
       "title": "Shibayan feat. yana - Fall in the Dark",
       "preview": "https://assets.ppy.sh/artists/432/M%C3%A1gico Cat%C3%A1strofe/Shibayan feat. yana - Fall in the Dark.mp3",
       "ranked_modes": [
-        "osu"
+        "osu",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "taiko": [
+          103003
+        ],
         "osu": [
           1531566
         ]
@@ -191,5 +195,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-11-30T12:39:55Z"
+  "updated_at": "2026-12-07T01:10:26Z"
 }

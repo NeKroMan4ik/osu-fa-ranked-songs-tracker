@@ -55,6 +55,18 @@
       }
     },
     {
+      "title": "Power Trip",
+      "preview": "https://assets.ppy.sh/artists/233/Songs/Boom_Kitty_-_Power_Trip.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2595644
+        ]
+      }
+    },
+    {
       "title": "Shredageddon",
       "preview": "https://assets.ppy.sh/artists/233/Songs/Boom Kitty - Shredageddon.mp3",
       "ranked_modes": [
@@ -187,12 +199,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Power Trip",
-      "preview": "https://assets.ppy.sh/artists/233/Songs/Boom_Kitty_-_Power_Trip.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Pursuit",
       "preview": "https://assets.ppy.sh/artists/233/Songs/Boom Kitty - Pursuit.mp3",
       "ranked_modes": [],
@@ -229,5 +235,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-11-30T12:31:00Z"
+  "updated_at": "2026-12-07T01:01:35Z"
 }

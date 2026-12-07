@@ -58,9 +58,13 @@
       "preview": "https://assets.ppy.sh/artists/77/Songs/MIMI_-_Gyutte.mp3",
       "ranked_modes": [
         "mania",
-        "osu"
+        "osu",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "taiko": [
+          2590963
+        ],
         "mania": [
           2160681
         ],
@@ -146,6 +150,18 @@
         ],
         "fruits": [
           1211572
+        ]
+      }
+    },
+    {
+      "title": "Le Rouge",
+      "preview": "https://assets.ppy.sh/artists/77/previews/3021.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2603637
         ]
       }
     },
@@ -519,17 +535,11 @@
       }
     },
     {
-      "title": "Le Rouge",
-      "preview": "https://assets.ppy.sh/artists/77/previews/3021.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Soshite Yoruto Tomoru",
       "preview": "https://assets.ppy.sh/artists/77/previews/3022.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-11-30T12:36:47Z"
+  "updated_at": "2026-12-07T01:07:18Z"
 }

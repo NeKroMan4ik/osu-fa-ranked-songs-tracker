@@ -43,6 +43,18 @@
       }
     },
     {
+      "title": "osu!mania SQUID GAME Sound Team - SUBTERRANEAN DRIFT <<Sole Survivor>>",
+      "preview": "https://assets.ppy.sh/artists/392/Songs/osumania_SQUID_GAME_Sound_Team_-_SUBTERRANEAN_DRIFT___Sole_Survivor__.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2314646
+        ]
+      }
+    },
+    {
       "title": "Partition",
       "preview": "https://assets.ppy.sh/artists/392/Songs/Sydosys_-_Partition.mp3",
       "ranked_modes": [
@@ -62,10 +74,14 @@
       "title": "Radium",
       "preview": "https://assets.ppy.sh/artists/392/Songs/Sydosys_-_Radium.mp3",
       "ranked_modes": [
+        "fruits",
         "mania",
         "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "fruits": [
+          2573473
+        ],
         "osu": [
           2585628
         ],
@@ -90,9 +106,13 @@
       "title": "TWC Sound Team \"Xurv Stasis Rasufim\" - Kaze no Denwa",
       "preview": "https://assets.ppy.sh/artists/392/Songs/TWC_Sound_Team_Xurv_Stasis_Rasufim_-_Kaze_no_Denwa.mp3",
       "ranked_modes": [
+        "mania",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "mania": [
+          2513687
+        ],
         "taiko": [
           2166504
         ]
@@ -139,12 +159,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "osu!mania SQUID GAME Sound Team - SUBTERRANEAN DRIFT <<Sole Survivor>>",
-      "preview": "https://assets.ppy.sh/artists/392/Songs/osumania_SQUID_GAME_Sound_Team_-_SUBTERRANEAN_DRIFT___Sole_Survivor__.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Serrate",
       "preview": "https://assets.ppy.sh/artists/392/Songs/Sydosys_-_Serrate.mp3",
       "ranked_modes": [],
@@ -163,5 +177,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-11-30T12:40:40Z"
+  "updated_at": "2026-12-07T01:11:11Z"
 }

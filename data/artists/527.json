@@ -242,6 +242,18 @@
       }
     },
     {
+      "title": "Viyella's Memory",
+      "preview": "https://assets.ppy.sh/artists/527/Songs/Laur - Viyella%27s Memory.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2597955
+        ]
+      }
+    },
+    {
       "title": "Viyella's Nightmare",
       "preview": "https://assets.ppy.sh/artists/527/Songs/Laur - Viyella%27s Nightmare.mp3",
       "ranked_modes": [
@@ -328,13 +340,7 @@
       "preview": "https://assets.ppy.sh/artists/527/Songs/Laur - Venomous Virus.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "Viyella's Memory",
-      "preview": "https://assets.ppy.sh/artists/527/Songs/Laur - Viyella%27s Memory.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-11-30T12:35:40Z"
+  "updated_at": "2026-12-07T01:06:12Z"
 }
