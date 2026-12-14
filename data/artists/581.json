@@ -16,6 +16,18 @@
       }
     },
     {
+      "title": "Fujiyori, EONI - Dream of Us (feat. Okayu)",
+      "preview": "https://assets.ppy.sh/artists/581/Songs/Fujiyori_EONI_-_Dream_of_Us_feat._Okayu.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2527897
+        ]
+      }
+    },
+    {
       "title": "Uraomote Love Letter (feat. Yamishiro Meme)",
       "preview": "https://assets.ppy.sh/artists/581/Songs/Fujiyori_-_Uraomote_Love_Letter_feat._Yamishiro_Meme.mp3",
       "ranked_modes": [
@@ -26,12 +38,6 @@
           2523931
         ]
       }
-    },
-    {
-      "title": "Fujiyori, EONI - Dream of Us (feat. Okayu)",
-      "preview": "https://assets.ppy.sh/artists/581/Songs/Fujiyori_EONI_-_Dream_of_Us_feat._Okayu.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
     },
     {
       "title": "Fujiyori, Mayori - Seeing Lights",
@@ -46,5 +52,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-07T01:03:44Z"
+  "updated_at": "2026-12-14T08:34:29Z"
 }

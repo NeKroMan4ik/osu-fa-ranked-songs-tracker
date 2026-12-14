@@ -1,0 +1,31 @@
+{
+  "id": 588,
+  "name": "Dritic",
+  "tracks": [
+    {
+      "title": "Ethereal",
+      "preview": "https://assets.ppy.sh/artists/588/Ethereal/Dritic - Ethereal.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Stuck in Time",
+      "preview": "https://assets.ppy.sh/artists/588/Stuck in Time/Dritic - Stuck in Time.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Tell Me (feat. Evoke)",
+      "preview": "https://assets.ppy.sh/artists/588/Tell Me/Dritic - Tell Me (feat. Evoke).mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Within",
+      "preview": "https://assets.ppy.sh/artists/588/Within/Dritic - Within.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    }
+  ],
+  "updated_at": "2026-12-14T08:33:31Z"
+}

@@ -73,11 +73,23 @@
       "beatmapset_ids_by_mode": {}
     },
     {
+      "title": "Xeven as \"OdiN\" - AKRASiEL",
+      "preview": "https://assets.ppy.sh/artists/475/Songs/Xeven_as_OdiN_-_AKRASiEL.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
       "title": "Xeven as \"OdiN\" - RAGN/a/ROk",
       "preview": "https://assets.ppy.sh/artists/475/Songs/Xeven as OdiN - RAGNaROk.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Xeven as \"OdiN\" - Winter solstice",
+      "preview": "https://assets.ppy.sh/artists/475/Songs/Xeven_as_OdiN_-_Winter_solstice.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-07T01:12:49Z"
+  "updated_at": "2026-12-14T08:44:23Z"
 }

@@ -42,9 +42,13 @@
       "title": "Story In Everlasting Princess",
       "preview": "https://assets.ppy.sh/artists/355/You %26 Me/Yokomin_-_Story_In_Everlasting_Princess.mp3",
       "ranked_modes": [
-        "mania"
+        "mania",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "taiko": [
+          527735
+        ],
         "mania": [
           332130
         ]
@@ -108,5 +112,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-07T01:13:00Z"
+  "updated_at": "2026-12-14T08:44:36Z"
 }

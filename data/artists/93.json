@@ -272,6 +272,18 @@
       }
     },
     {
+      "title": "Reincarnation",
+      "preview": "https://assets.ppy.sh/artists/93/Ariabl%27eyeS 8th Mini Album -Concept Series %E2%85%A1- %E9%9F%BF%E5%A5%8F%E8%BC%AA%E5%BB%BB%E3%83%AD%E3%83%BC%E3%82%BC%E3%83%B3%E3%83%AC%E3%83%8D%E3%83%83%E3%83%88/Ariabl%27eyeS - Reincarnation.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2664104
+        ]
+      }
+    },
+    {
       "title": "Romanesque Romancia",
       "preview": "https://assets.ppy.sh/artists/93/Ariabl%27eyeS 6th Mini Album %E7%B5%82%E5%8A%87%E3%81%AE%E3%83%AD%E3%83%9E%E3%83%8D%E3%82%B9%E3%82%AF/Ariabl%27eyeS - Romanesque Romancia.mp3",
       "ranked_modes": [
@@ -630,12 +642,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Reincarnation",
-      "preview": "https://assets.ppy.sh/artists/93/Ariabl%27eyeS 8th Mini Album -Concept Series %E2%85%A1- %E9%9F%BF%E5%A5%8F%E8%BC%AA%E5%BB%BB%E3%83%AD%E3%83%BC%E3%82%BC%E3%83%B3%E3%83%AC%E3%83%8D%E3%83%83%E3%83%88/Ariabl%27eyeS - Reincarnation.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Reunion",
       "preview": "https://assets.ppy.sh/artists/93/Meimei Fiancailles Act 2/Ariabl%27eyeS - Reunion.mp3",
       "ranked_modes": [],
@@ -774,5 +780,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-07T01:00:59Z"
+  "updated_at": "2026-12-14T08:31:27Z"
 }

@@ -139,6 +139,18 @@
       }
     },
     {
+      "title": "Everything Will Freeze II",
+      "preview": "https://assets.ppy.sh/artists/45/Everything Will Freeze II/UNDEAD CORPORATION - Everything Will Freeze II.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2258408
+        ]
+      }
+    },
+    {
       "title": "Flowering Night Fever",
       "preview": "https://assets.ppy.sh/artists/45/previews/1182.mp3",
       "ranked_modes": [
@@ -227,6 +239,18 @@
         ],
         "taiko": [
           709336
+        ]
+      }
+    },
+    {
+      "title": "Kasokeshi Mono e",
+      "preview": "https://assets.ppy.sh/artists/45/previews/1109.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          1901839
         ]
       }
     },
@@ -695,12 +719,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Everything Will Freeze II",
-      "preview": "https://assets.ppy.sh/artists/45/Everything Will Freeze II/UNDEAD CORPORATION - Everything Will Freeze II.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Everything Will Freeze II (Instrumental)",
       "preview": "https://assets.ppy.sh/artists/45/Everything Will Freeze II/UNDEAD CORPORATION - Everything Will Freeze II (Instrumental).mp3",
       "ranked_modes": [],
@@ -853,12 +871,6 @@
     {
       "title": "Kami Kakushi",
       "preview": "https://assets.ppy.sh/artists/45/previews/1093.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "Kasokeshi Mono e",
-      "preview": "https://assets.ppy.sh/artists/45/previews/1109.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     },
@@ -1181,5 +1193,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-07T01:12:08Z"
+  "updated_at": "2026-12-14T08:43:38Z"
 }

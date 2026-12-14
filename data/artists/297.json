@@ -626,6 +626,18 @@
       }
     },
     {
+      "title": "yoshikawa45 vs. siesta45 Ep.2",
+      "preview": "https://assets.ppy.sh/artists/297/Songs/-45 - yoshikawa45 vs. siesta45 Ep.2.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2460542
+        ]
+      }
+    },
+    {
       "title": "ADDicTiON4500000",
       "preview": "https://assets.ppy.sh/artists/297/Utsugi no Hana/-45 - ADDicTiON4500000.mp3",
       "ranked_modes": [],
@@ -1046,12 +1058,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "yoshikawa45 vs. siesta45 Ep.2",
-      "preview": "https://assets.ppy.sh/artists/297/Songs/-45 - yoshikawa45 vs. siesta45 Ep.2.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Yuki no Thanatos",
       "preview": "https://assets.ppy.sh/artists/297/Utsugi no Hana/-45 - Yuki no Thanatos.mp3",
       "ranked_modes": [],
@@ -1064,5 +1070,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-07T00:59:44Z"
+  "updated_at": "2026-12-14T08:30:07Z"
 }

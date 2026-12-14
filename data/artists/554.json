@@ -31,6 +31,18 @@
       }
     },
     {
+      "title": "sunGlow!",
+      "preview": "https://assets.ppy.sh/artists/554/sunGlow!/awoKen - sunGlow!.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2594390
+        ]
+      }
+    },
+    {
       "title": "breath of fresh air",
       "preview": "https://assets.ppy.sh/artists/554/breath of fresh air/awoKen - breath of fresh air.mp3",
       "ranked_modes": [],
@@ -41,13 +53,7 @@
       "preview": "https://assets.ppy.sh/artists/554/PATTERN5/awoKen - PATTERN5.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "sunGlow!",
-      "preview": "https://assets.ppy.sh/artists/554/sunGlow!/awoKen - sunGlow!.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-07T01:01:13Z"
+  "updated_at": "2026-12-14T08:31:43Z"
 }

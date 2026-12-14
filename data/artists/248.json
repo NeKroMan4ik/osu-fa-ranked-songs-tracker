@@ -123,6 +123,18 @@
       }
     },
     {
+      "title": "Punish",
+      "preview": "https://assets.ppy.sh/artists/248/Songs/USAO - Punish.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2658336
+        ]
+      }
+    },
+    {
       "title": "Showdown",
       "preview": "https://assets.ppy.sh/artists/248/Kick%27s For Liberation 5/USAO - Showdown.mp3",
       "ranked_modes": [
@@ -233,12 +245,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Punish",
-      "preview": "https://assets.ppy.sh/artists/248/Songs/USAO - Punish.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Srav3R & USAO - Becouse of You",
       "preview": "https://assets.ppy.sh/artists/248/Songs/Srav3R %26 USAO - Becouse of You.mp3",
       "ranked_modes": [],
@@ -281,5 +287,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-07T01:12:13Z"
+  "updated_at": "2026-12-14T08:43:45Z"
 }

@@ -203,6 +203,12 @@
       "beatmapset_ids_by_mode": {}
     },
     {
+      "title": "BilliumMoto & Silentroom - A Capriccio in Blue",
+      "preview": "https://assets.ppy.sh/artists/38/Songs/BilliumMoto__Silentroom_-_A_Capriccio_in_Blue.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
       "title": "BilliumMoto x Akiri - Cryochemistry",
       "preview": "https://assets.ppy.sh/artists/38/Songs/BilliumMoto_x_Akiri_-_Cryochemistry.mp3",
       "ranked_modes": [],
@@ -275,5 +281,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-07T01:01:23Z"
+  "updated_at": "2026-12-14T08:31:54Z"
 }

@@ -209,6 +209,18 @@
       }
     },
     {
+      "title": "DeformedEutopia (Nirotiy + AiSS) - Chong Xiao - The Multitude of Empyrean -",
+      "preview": "https://assets.ppy.sh/artists/462/osu!mania 7K Chinese National Cup 2024/DeformedEutopia (Nirotiy %2B AiSS) - Chong Xiao - The Multitude of Empyrean -.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2279773
+        ]
+      }
+    },
+    {
       "title": "DJ Raisei - Catharticus ~ Herald angels sing",
       "preview": "https://assets.ppy.sh/artists/462/osu!mania Chinese National Cup 4K 2026 Rebirth/DJ Raisei - Catharticus %7E Herald angels sing.mp3",
       "ranked_modes": [
@@ -1299,12 +1311,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "DeformedEutopia (Nirotiy + AiSS) - Chong Xiao - The Multitude of Empyrean -",
-      "preview": "https://assets.ppy.sh/artists/462/osu!mania 7K Chinese National Cup 2024/DeformedEutopia (Nirotiy %2B AiSS) - Chong Xiao - The Multitude of Empyrean -.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Doomsday - Gear Up!! No Time Like The Present",
       "preview": "https://assets.ppy.sh/artists/462/MushoCup 2026/Doomsday - Gear Up!! No Time Like The Present.mp3",
       "ranked_modes": [],
@@ -2049,6 +2055,18 @@
       "beatmapset_ids_by_mode": {}
     },
     {
+      "title": "Xeven as \"OdiN\" - AKRASiEL",
+      "preview": "https://assets.ppy.sh/artists/462/osu! North %26 South American Taiko Tournament 2026/Xeven_as_OdiN_-_AKRASiEL.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Xeven as \"OdiN\" - Winter solstice",
+      "preview": "https://assets.ppy.sh/artists/462/osu! North %26 South American Taiko Tournament 2026/Xeven_as_OdiN_-_Winter_solstice.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
       "title": "Xeven as _OdiN_ - Ouroboros",
       "preview": "https://assets.ppy.sh/artists/462/Resurrection Cup 2025/Xeven as %27OdiN%27 - Ouroboros.mp3",
       "ranked_modes": [],
@@ -2067,5 +2085,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-07T01:08:35Z"
+  "updated_at": "2026-12-14T08:39:47Z"
 }

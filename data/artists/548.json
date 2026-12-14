@@ -107,6 +107,18 @@
       }
     },
     {
+      "title": "Otherside Dance Fall!!!",
+      "preview": "https://assets.ppy.sh/artists/548/Songs/Adust Rain - Otherside Dance Fall!!!.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2566798
+        ]
+      }
+    },
+    {
       "title": "psychology",
       "preview": "https://assets.ppy.sh/artists/548/Songs/Adust Rain - psychology.mp3",
       "ranked_modes": [
@@ -165,17 +177,11 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Otherside Dance Fall!!!",
-      "preview": "https://assets.ppy.sh/artists/548/Songs/Adust Rain - Otherside Dance Fall!!!.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Pretty Pretty Dark",
       "preview": "https://assets.ppy.sh/artists/548/Songs/Adust Rain - Pretty Pretty Dark.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-07T01:00:09Z"
+  "updated_at": "2026-12-14T08:30:33Z"
 }

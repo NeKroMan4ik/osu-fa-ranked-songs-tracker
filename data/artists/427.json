@@ -216,6 +216,12 @@
       "beatmapset_ids_by_mode": {}
     },
     {
+      "title": "FULL MOON",
+      "preview": "https://assets.ppy.sh/artists/427/Songs/WangleLine_-_FULL_MOON.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
       "title": "Liney Lemons (WangleLine's -CITRUS CATASTROPHE- Self-Remix)",
       "preview": "https://assets.ppy.sh/artists/427/Songs/WangleLine_-_Liney_Lemons_WangleLines_-CITRUS_CATASTROPHE-_Self-Remix.mp3",
       "ranked_modes": [],
@@ -282,5 +288,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-07T01:12:29Z"
+  "updated_at": "2026-12-14T08:44:01Z"
 }
