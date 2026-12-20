@@ -6,9 +6,13 @@
       "title": "and the day goes on",
       "preview": "https://assets.ppy.sh/artists/236/Songs/bill wurtz - and the day goes on.mp3",
       "ranked_modes": [
+        "fruits",
         "osu"
       ],
       "beatmapset_ids_by_mode": {
+        "fruits": [
+          2562739
+        ],
         "osu": [
           2529415
         ]
@@ -192,5 +196,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-14T08:31:50Z"
+  "updated_at": "2026-12-20T22:11:00Z"
 }

@@ -169,9 +169,13 @@
       "title": "Little Heart no Bouken",
       "preview": "https://assets.ppy.sh/artists/215/Songs/Chroma - Little Heart no Bouken.mp3",
       "ranked_modes": [
+        "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2625484
+        ],
         "taiko": [
           1745081
         ]
@@ -301,5 +305,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-14T08:32:34Z"
+  "updated_at": "2026-12-20T22:11:45Z"
 }

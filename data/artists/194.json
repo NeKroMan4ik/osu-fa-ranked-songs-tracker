@@ -164,6 +164,18 @@
       }
     },
     {
+      "title": "Stray Sheep",
+      "preview": "https://assets.ppy.sh/artists/194/Imperfection of Imaginary Number/Release Hallucination - Stray Sheep.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2345976
+        ]
+      }
+    },
+    {
       "title": "VANITAS",
       "preview": "https://assets.ppy.sh/artists/194/Songs/Release_Hallucination_-_VANITAS.mp3",
       "ranked_modes": [
@@ -256,12 +268,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Stray Sheep",
-      "preview": "https://assets.ppy.sh/artists/194/Imperfection of Imaginary Number/Release Hallucination - Stray Sheep.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "The Children For Justice",
       "preview": "https://assets.ppy.sh/artists/194/ANIMA/Release Hallucination - The Children For Justice.mp3",
       "ranked_modes": [],
@@ -280,5 +286,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-14T08:40:43Z"
+  "updated_at": "2026-12-20T22:20:16Z"
 }

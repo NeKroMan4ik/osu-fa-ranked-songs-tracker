@@ -46,10 +46,14 @@
       "title": "Miku",
       "preview": "https://assets.ppy.sh/artists/454/Miku/Anamanaguchi - Miku.mp3",
       "ranked_modes": [
+        "fruits",
         "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "fruits": [
+          2333808
+        ],
         "taiko": [
           2314946
         ],
@@ -137,5 +141,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-14T08:31:03Z"
+  "updated_at": "2026-12-20T22:10:11Z"
 }

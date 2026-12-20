@@ -216,6 +216,7 @@
       ],
       "beatmapset_ids_by_mode": {
         "mania": [
+          2133204,
           2279773
         ]
       }
@@ -1221,6 +1222,18 @@
       "beatmapset_ids_by_mode": {}
     },
     {
+      "title": "Attoclef - Cadmium Lemon Candy",
+      "preview": "https://assets.ppy.sh/artists/462/Catch Indonesia Cup Open 2026/Attoclef_-_Cadmium_Lemon_Candy.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Autezz - HYPERCHROMAPHANTASMATICNEUROMORPHOGENESIS",
+      "preview": "https://assets.ppy.sh/artists/462/Catch Indonesia Cup Open 2026/Autezz_-_HYPERCHROMAPHANTASMATICNEUROMORPHOGENESIS.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
       "title": "AXiS as \"EQUiON\" - Intercosmic",
       "preview": "https://assets.ppy.sh/artists/462/Resurrection Cup 2025/AXiS as EQUiON - Intercosmic.mp3",
       "ranked_modes": [],
@@ -1229,6 +1242,12 @@
     {
       "title": "Axya - Again, Weeping Brilliantly",
       "preview": "https://assets.ppy.sh/artists/462/Corsace Open 2023 Penance/Axya - Again%2C Weeping Brilliantly.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "azure & Lames - NOCTELUNE",
+      "preview": "https://assets.ppy.sh/artists/462/Catch Indonesia Cup Open 2026/azure__Lames_-_NOCTELUNE.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     },
@@ -1289,6 +1308,12 @@
     {
       "title": "coul vs. ByStarStruck - Undinemaris",
       "preview": "https://assets.ppy.sh/artists/462/MushoCup 2026/coul vs. ByStarStruck - Undinemaris.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Cubey - Acedia",
+      "preview": "https://assets.ppy.sh/artists/462/Catch Indonesia Cup Open 2026/Cubey_-_Acedia.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     },
@@ -1385,6 +1410,12 @@
     {
       "title": "Fox Rush - Cloudgazing",
       "preview": "https://assets.ppy.sh/artists/462/Songs/Fox_Rush_-_Cloudgazing.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Frateloz - /CATASTROPHIC/-/MECHANISM/",
+      "preview": "https://assets.ppy.sh/artists/462/Catch Indonesia Cup Open 2026/Frateloz_-_CATASTROPHIC-MECHANISM.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     },
@@ -2013,6 +2044,12 @@
       "beatmapset_ids_by_mode": {}
     },
     {
+      "title": "XADA - The Purge",
+      "preview": "https://assets.ppy.sh/artists/462/Catch Indonesia Cup Open 2026/XADA_-_The_Purge.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
       "title": "XenjeS - DiSCOLORATiON",
       "preview": "https://assets.ppy.sh/artists/462/osu! Austrian Tournament/XenjeS - DiSCOLORATiON.mp3",
       "ranked_modes": [],
@@ -2085,5 +2122,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-14T08:39:47Z"
+  "updated_at": "2026-12-20T22:19:18Z"
 }

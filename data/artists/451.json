@@ -3,11 +3,17 @@
   "name": "Attoclef",
   "tracks": [
     {
+      "title": "Cadmium Lemon Candy",
+      "preview": "https://assets.ppy.sh/artists/451/Songs/Attoclef_-_Cadmium_Lemon_Candy.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
       "title": "Naples Yellow Mango",
       "preview": "https://assets.ppy.sh/artists/451/Songs/Attoclef - Naples Yellow Mango.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-14T08:31:39Z"
+  "updated_at": "2026-12-20T22:10:47Z"
 }

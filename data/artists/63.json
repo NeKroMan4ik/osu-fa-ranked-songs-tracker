@@ -32,6 +32,18 @@
       }
     },
     {
+      "title": "Old Nothing",
+      "preview": "https://assets.ppy.sh/artists/63/previews/1764.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2312768
+        ]
+      }
+    },
+    {
       "title": "Subtle Change (Including The Forest of Transition and Dissatisfaction Dance)",
       "preview": "https://assets.ppy.sh/artists/63/previews/1765.mp3",
       "ranked_modes": [
@@ -87,13 +99,7 @@
       "preview": "https://assets.ppy.sh/artists/63/previews/1761.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "Old Nothing",
-      "preview": "https://assets.ppy.sh/artists/63/previews/1764.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-14T08:40:58Z"
+  "updated_at": "2026-12-20T22:20:32Z"
 }

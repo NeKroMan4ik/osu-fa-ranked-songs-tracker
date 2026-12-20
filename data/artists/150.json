@@ -133,6 +133,18 @@
       }
     },
     {
+      "title": "BlackY vs. cosMo@BousouP - Improvisation Colosseum",
+      "preview": "https://assets.ppy.sh/artists/150/Songs/BlackY vs. cosMo%40BousouP - Improvisation Colosseum.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2069403
+        ]
+      }
+    },
+    {
       "title": "BlackY vs. Yooh - Happy Voice",
       "preview": "https://assets.ppy.sh/artists/150/Songs/BlackY vs. Yooh - Happy Voice.mp3",
       "ranked_modes": [
@@ -398,12 +410,6 @@
     {
       "title": "BlackY feat. Risa Yuzuki - Your Wings (vs. Yooh)",
       "preview": "https://assets.ppy.sh/artists/150/Songs/BlackY feat. Risa Yuzuki - Your Wings (vs. Yooh).mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "BlackY vs. cosMo@BousouP - Improvisation Colosseum",
-      "preview": "https://assets.ppy.sh/artists/150/Songs/BlackY vs. cosMo%40BousouP - Improvisation Colosseum.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     },
@@ -834,5 +840,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-14T08:31:57Z"
+  "updated_at": "2026-12-20T22:11:06Z"
 }

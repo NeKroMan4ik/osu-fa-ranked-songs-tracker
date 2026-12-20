@@ -156,9 +156,13 @@
       "title": "Of The Leper Butterflies",
       "preview": "https://assets.ppy.sh/artists/86/previews/2229.mp3",
       "ranked_modes": [
+        "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2601695
+        ],
         "taiko": [
           1896945
         ]
@@ -231,5 +235,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-14T08:39:03Z"
+  "updated_at": "2026-12-20T22:18:32Z"
 }

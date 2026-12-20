@@ -2521,9 +2521,13 @@
       "preview": "https://assets.ppy.sh/artists/31/heart of android/Camellia - This Future (we didn%27t expect).mp3",
       "ranked_modes": [
         "mania",
+        "osu",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          1174197
+        ],
         "mania": [
           2018820,
           2221620,
@@ -3250,5 +3254,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-14T08:32:22Z"
+  "updated_at": "2026-12-20T22:11:33Z"
 }

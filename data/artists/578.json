@@ -5,9 +5,15 @@
     {
       "title": "Killing Time",
       "preview": "https://assets.ppy.sh/artists/578/Killing Time/F A K E S - Killing Time.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2654516
+        ]
+      }
     }
   ],
-  "updated_at": "2026-12-14T08:34:05Z"
+  "updated_at": "2026-12-20T22:13:20Z"
 }
