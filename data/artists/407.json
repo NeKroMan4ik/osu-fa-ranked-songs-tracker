@@ -71,9 +71,13 @@
       "preview": "https://assets.ppy.sh/artists/407/Songs/Cansol_-_Out_of_Place.mp3",
       "ranked_modes": [
         "fruits",
-        "osu"
+        "osu",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "taiko": [
+          2527074
+        ],
         "fruits": [
           2492228
         ],
@@ -118,5 +122,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-20T22:11:36Z"
+  "updated_at": "2026-12-27T22:49:05Z"
 }

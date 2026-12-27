@@ -27,6 +27,18 @@
       }
     },
     {
+      "title": "Haszan & Overload - We Can Come Back (osu! edit)",
+      "preview": "https://assets.ppy.sh/artists/26/previews/3014.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2598709
+        ]
+      }
+    },
+    {
       "title": "James Portland - Sky",
       "preview": "https://assets.ppy.sh/artists/26/previews/552.mp3",
       "ranked_modes": [
@@ -175,12 +187,6 @@
     {
       "title": "Gourski - Luminous",
       "preview": "https://assets.ppy.sh/artists/26/previews/549.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "Haszan & Overload - We Can Come Back (osu! edit)",
-      "preview": "https://assets.ppy.sh/artists/26/previews/3014.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     },
@@ -365,5 +371,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-20T22:14:32Z"
+  "updated_at": "2026-12-27T22:51:52Z"
 }

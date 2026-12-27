@@ -315,9 +315,13 @@
       "title": "Legend of Genesis",
       "preview": "https://assets.ppy.sh/artists/33/Songs/HyuN - Legend of Genesis.mp3",
       "ranked_modes": [
-        "osu"
+        "osu",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "taiko": [
+          2416902
+        ],
         "osu": [
           891356
         ]
@@ -550,5 +554,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-20T22:14:45Z"
+  "updated_at": "2026-12-27T22:52:05Z"
 }

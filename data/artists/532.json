@@ -15,6 +15,18 @@
       }
     },
     {
+      "title": "LaXal feat. Find The Rabbit - Eeveelution",
+      "preview": "https://assets.ppy.sh/artists/532/Songs/LaXal feat. Find The Rabbit - Eeveelution.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2652289
+        ]
+      }
+    },
+    {
       "title": "LaXal feat. Melissa Brooks - Horizons",
       "preview": "https://assets.ppy.sh/artists/532/Songs/LaXal feat. Melissa Brooks - Horizons.mp3",
       "ranked_modes": [
@@ -33,17 +45,11 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "LaXal feat. Find The Rabbit - Eeveelution",
-      "preview": "https://assets.ppy.sh/artists/532/Songs/LaXal feat. Find The Rabbit - Eeveelution.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Sans On The Move",
       "preview": "https://assets.ppy.sh/artists/532/Songs/LaXal - Sans On The Move.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-20T22:16:35Z"
+  "updated_at": "2026-12-27T22:53:50Z"
 }

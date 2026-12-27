@@ -38,10 +38,14 @@
       "title": "eastward",
       "preview": "https://assets.ppy.sh/artists/72/previews/1961.mp3",
       "ranked_modes": [
+        "fruits",
         "mania",
         "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "fruits": [
+          1331398
+        ],
         "taiko": [
           630364,
           1141099
@@ -354,5 +358,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-20T22:14:02Z"
+  "updated_at": "2026-12-27T22:51:24Z"
 }

@@ -1,0 +1,49 @@
+{
+  "id": 593,
+  "name": "Parannoul",
+  "tracks": [
+    {
+      "title": "Analog Sentimentalism",
+      "preview": "https://assets.ppy.sh/artists/593/Songs/Parannoul - Analog Sentimentalism.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Arrival",
+      "preview": "https://assets.ppy.sh/artists/593/Songs/Parannoul - Arrival.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Beautiful World",
+      "preview": "https://assets.ppy.sh/artists/593/Songs/Parannoul - Beautiful World.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Excuse",
+      "preview": "https://assets.ppy.sh/artists/593/Songs/Parannoul - Excuse.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Gold River",
+      "preview": "https://assets.ppy.sh/artists/593/Songs/Parannoul - Gold River.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "Maybe Somewhere",
+      "preview": "https://assets.ppy.sh/artists/593/Songs/Parannoul - Maybe Somewhere.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    },
+    {
+      "title": "White Ceiling",
+      "preview": "https://assets.ppy.sh/artists/593/Songs/Parannoul - White Ceiling.mp3",
+      "ranked_modes": [],
+      "beatmapset_ids_by_mode": {}
+    }
+  ],
+  "updated_at": "2026-12-27T22:56:38Z"
+}

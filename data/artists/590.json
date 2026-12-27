@@ -3,6 +3,30 @@
   "name": "TAKIO",
   "tracks": [
     {
+      "title": "Kamigami no Sumau Ten'iki (self cover)",
+      "preview": "https://assets.ppy.sh/artists/590/Songs/TAKIO - Kamigami no Sumau Ten%27iki (self cover).mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2530258
+        ]
+      }
+    },
+    {
+      "title": "Kousoku 105gou XXXsen",
+      "preview": "https://assets.ppy.sh/artists/590/Kousoku 105gou XXXsen/TAKIO - Kousoku 105gou XXXsen.mp3",
+      "ranked_modes": [
+        "mania"
+      ],
+      "beatmapset_ids_by_mode": {
+        "mania": [
+          2535725
+        ]
+      }
+    },
+    {
       "title": "Asterism o Meguru Kairou",
       "preview": "https://assets.ppy.sh/artists/590/Songs/TAKIO - Asterism o Meguru Kairou.mp3",
       "ranked_modes": [],
@@ -21,20 +45,8 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Kamigami no Sumau Ten'iki (self cover)",
-      "preview": "https://assets.ppy.sh/artists/590/Songs/TAKIO - Kamigami no Sumau Ten%27iki (self cover).mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "Kono Tabiji ga Owari o Mukaete mo",
       "preview": "https://assets.ppy.sh/artists/590/Kono Tabiji ga Owari o Mukaete mo/TAKIO - Kono Tabiji ga Owari o Mukaete mo.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
-      "title": "Kousoku 105gou XXXsen",
-      "preview": "https://assets.ppy.sh/artists/590/Kousoku 105gou XXXsen/TAKIO - Kousoku 105gou XXXsen.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     },
@@ -57,5 +69,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-20T22:22:31Z"
+  "updated_at": "2026-12-27T22:59:29Z"
 }

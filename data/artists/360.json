@@ -27,12 +27,28 @@
       }
     },
     {
+      "title": "Nyan Nyan Dive",
+      "preview": "https://assets.ppy.sh/artists/360/Nyan Nyan Dive/Aice room - Nyan Nyan Dive.mp3",
+      "ranked_modes": [
+        "fruits"
+      ],
+      "beatmapset_ids_by_mode": {
+        "fruits": [
+          2635973
+        ]
+      }
+    },
+    {
       "title": "Nyan Nyan Dive (EmoCosine Remix)",
       "preview": "https://assets.ppy.sh/artists/360/Nyan Nyan Dive/Aice room - Nyan Nyan Dive (EmoCosine Remix).mp3",
       "ranked_modes": [
+        "fruits",
         "mania"
       ],
       "beatmapset_ids_by_mode": {
+        "fruits": [
+          2635972
+        ],
         "mania": [
           1999339
         ]
@@ -81,17 +97,11 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Nyan Nyan Dive",
-      "preview": "https://assets.ppy.sh/artists/360/Nyan Nyan Dive/Aice room - Nyan Nyan Dive.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "The BATTLE!",
       "preview": "https://assets.ppy.sh/artists/360/Archive vol. 1/Aice room - The BATTLE!.mp3",
       "ranked_modes": [],
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-20T22:09:47Z"
+  "updated_at": "2026-12-27T22:47:20Z"
 }

@@ -6,11 +6,24 @@
       "title": "Ashita e tobutameni (TV Size)",
       "preview": "https://assets.ppy.sh/artists/20/Songs/Trial %26 Error - Ashita e tobutameni (TV Size).mp3",
       "ranked_modes": [
-        "mania"
+        "fruits",
+        "mania",
+        "osu",
+        "taiko"
       ],
       "beatmapset_ids_by_mode": {
+        "osu": [
+          2585453
+        ],
         "mania": [
-          2122738
+          2122738,
+          2585453
+        ],
+        "fruits": [
+          2585453
+        ],
+        "taiko": [
+          2585453
         ]
       }
     },
@@ -175,5 +188,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-20T22:23:11Z"
+  "updated_at": "2026-12-27T23:00:07Z"
 }

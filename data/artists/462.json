@@ -185,6 +185,18 @@
       }
     },
     {
+      "title": "Cubey - Acedia",
+      "preview": "https://assets.ppy.sh/artists/462/Catch Indonesia Cup Open 2026/Cubey_-_Acedia.mp3",
+      "ranked_modes": [
+        "fruits"
+      ],
+      "beatmapset_ids_by_mode": {
+        "fruits": [
+          2662575
+        ]
+      }
+    },
+    {
       "title": "Darkney - Prism Fall",
       "preview": "https://assets.ppy.sh/artists/462/Locus 2025/Darkney - Prism Fall.mp3",
       "ranked_modes": [
@@ -1312,12 +1324,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Cubey - Acedia",
-      "preview": "https://assets.ppy.sh/artists/462/Catch Indonesia Cup Open 2026/Cubey_-_Acedia.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "CyanMilkyWay - The Sunken Star",
       "preview": "https://assets.ppy.sh/artists/462/Oceanic Amateurs Regional/CyanMilkyWay_-_The_Sunken_Star.mp3",
       "ranked_modes": [],
@@ -2122,5 +2128,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-20T22:19:18Z"
+  "updated_at": "2026-12-27T22:56:24Z"
 }

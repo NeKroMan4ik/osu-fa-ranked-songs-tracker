@@ -3,6 +3,18 @@
   "name": "orangentle / Yu_Asahina",
   "tracks": [
     {
+      "title": "Desk Top Mods ~improvization",
+      "preview": "https://assets.ppy.sh/artists/118/oto no otsumami/Yu_Asahina - Desk Top Mods ~improvization.mp3",
+      "ranked_modes": [
+        "taiko"
+      ],
+      "beatmapset_ids_by_mode": {
+        "taiko": [
+          2669721
+        ]
+      }
+    },
+    {
       "title": "HAELEQUINZ -the clown of 24stairs-",
       "preview": "https://assets.ppy.sh/artists/118/HAELEQUIN-HAELEQ∩INZ/orangentle  Yu_Asahina - HAELEQUINZ -the clown of 24stairs-.mp3",
       "ranked_modes": [
@@ -103,12 +115,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "Desk Top Mods ~improvization",
-      "preview": "https://assets.ppy.sh/artists/118/oto no otsumami/Yu_Asahina - Desk Top Mods ~improvization.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "EMOTIONALL BRINGBACKK",
       "preview": "https://assets.ppy.sh/artists/118/Songs/Yu_Asahina vs. orangentle - EMOTIONALL BRINGBACKK.mp3",
       "ranked_modes": [],
@@ -169,5 +175,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-20T22:19:13Z"
+  "updated_at": "2026-12-27T22:56:20Z"
 }

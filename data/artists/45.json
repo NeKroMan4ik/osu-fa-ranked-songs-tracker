@@ -445,6 +445,18 @@
       }
     },
     {
+      "title": "The World Stands Frozen",
+      "preview": "https://assets.ppy.sh/artists/45/Songs/UNDEAD_CORPORATION_-_The_World_Stands_Frozen.mp3",
+      "ranked_modes": [
+        "osu"
+      ],
+      "beatmapset_ids_by_mode": {
+        "osu": [
+          2662195
+        ]
+      }
+    },
+    {
       "title": "Tokoyo Omohikane no Kami",
       "preview": "https://assets.ppy.sh/artists/45/previews/1099.mp3",
       "ranked_modes": [
@@ -1109,12 +1121,6 @@
       "beatmapset_ids_by_mode": {}
     },
     {
-      "title": "The World Stands Frozen",
-      "preview": "https://assets.ppy.sh/artists/45/Songs/UNDEAD_CORPORATION_-_The_World_Stands_Frozen.mp3",
-      "ranked_modes": [],
-      "beatmapset_ids_by_mode": {}
-    },
-    {
       "title": "This is war",
       "preview": "https://assets.ppy.sh/artists/45/previews/1136.mp3",
       "ranked_modes": [],
@@ -1193,5 +1199,5 @@
       "beatmapset_ids_by_mode": {}
     }
   ],
-  "updated_at": "2026-12-20T22:23:22Z"
+  "updated_at": "2026-12-27T23:00:18Z"
 }
